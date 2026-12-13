@@ -40,8 +40,44 @@ back to general best practice.
 
 ## Install
 
+### Install with npx (recommended)
+
 ```bash
-git clone https://github.com/<your-username>/all-skills.git
+npx @rayyan4t4/all-skills
+```
+
+That installs the `@all-skills` router and all 50 skills into every agent
+skills directory already on the machine — Claude Code (`~/.claude/skills`),
+Codex (`~/.codex/skills`), Muse / generic agent (`~/.muse/skills`), and
+Google Antigravity (`~/.gemini/config/skills/`, the global path shared by
+the Antigravity App, CLI and IDE). If none of those exist yet, it installs
+to Claude Code's location and says so.
+
+Pick targets explicitly, or install somewhere custom:
+
+```bash
+npx @rayyan4t4/all-skills --target antigravity
+npx @rayyan4t4/all-skills --target claude,codex
+npx @rayyan4t4/all-skills --target all
+npx @rayyan4t4/all-skills --dir /path/to/your/agent/skills
+npx @rayyan4t4/all-skills --dir <your-project>/.agents/skills   # Antigravity, one project only
+npx @rayyan4t4/all-skills --dry-run   # see what would be copied, change nothing
+npx @rayyan4t4/all-skills --list      # list the skills, then exit
+```
+
+Why the scoped name? Plain `all-skills` on npm was published before and
+then unpublished, so that name is taken — `@rayyan4t4/all-skills` is the
+name to use.
+
+> **Not published yet.** The npm package is built and ready in this repo
+> (`package.json` + `bin/install.js`), but publishing to npm needs the
+> owner's npm login — run `npm publish --access public` once from this repo
+> and the command above goes live.
+
+### Install by cloning
+
+```bash
+git clone https://github.com/rayyan4t4/all-skills.git
 ```
 
 Then point your agent at it — pick the method your agent system supports:
@@ -49,6 +85,8 @@ Then point your agent at it — pick the method your agent system supports:
 | Agent system | How to install |
 |---|---|
 | **Claude Code** | Copy or symlink the repo's `skills/` folders into `~/.claude/skills/`, or add the repo path as a skill source. The root `SKILL.md` is the `all-skills` skill. |
+| **Codex** | Copy or symlink the repo's `skills/` folders into `~/.codex/skills/`. |
+| **Google Antigravity** | Copy or symlink the repo's `skills/` folders into `~/.gemini/config/skills/` (all projects), or into `<project>/.agents/skills/` for one project. Note: Antigravity's docs disagree on surface-specific legacy paths — `~/.gemini/config/skills/` is the best-supported global path; if it does not pick skills up there, use the per-project `.agents/skills` folder. `~/.antigravity/skills` is not a documented path. |
 | **Muse / generic agent with a skills folder** | Copy/symlink `skills/*` into your agent's skills directory, and the root `SKILL.md` as the `all-skills` skill. |
 | **Any agent that reads a repo** | Clone it, then tell the agent once: "Use `@all-skills` from `<path>/all-skills` — read its root SKILL.md as the router and its `skills/INDEX.md` as the registry." |
 

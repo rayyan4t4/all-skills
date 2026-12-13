@@ -15,7 +15,11 @@ right specialist skill(s) automatically.
 Read `skills/INDEX.md` (human-readable) or `skills/index.json`
 (machine-readable) — one file, in one go. That file is the complete list of
 skills, with trigger keywords, when-to-use, and when-NOT-to-use for each.
-Do NOT list, open, or scan every folder under `skills/`. Do NOT read all
+Installed layout: the registry sits at `skills/INDEX.md` relative to this
+router file (repo checkout, or the `all-skills/` folder the npx installer
+creates). If that path does not exist — some tools flatten an install — look
+for `INDEX.md` / `index.json` next to this file instead and read whichever
+exists. Do NOT list, open, or scan every folder under `skills/`. Do NOT read all
 50 SKILL.md files. The registry is the only file you read at routing time.
 
 **Step 2 — Match the prompt against trigger keywords.**
