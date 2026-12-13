@@ -1,836 +1,505 @@
 {
-  "registry": "all-skills",
-  "version": 1,
-  "how_to_route": "Read this file only. Match the prompt against trigger_keywords, pick the top 1-3 skills by keyword + object match, then read only those SKILL.md files. Do NOT scan all skill folders.",
+  "version": 2,
   "skills": [
     {
-      "name": "ui-design",
-      "title": "UI / UX Design",
-      "description": "Design interfaces, layouts, wireframes, colours and user flows.",
-      "trigger_keywords": [
-        "design UI",
-        "layout",
-        "wireframe",
-        "mockup",
-        "colour scheme",
-        "typography",
-        "user flow",
-        "app screen",
-        "redesign interface"
-      ],
-      "when_to_use": "Designing or redesigning a screen, page, or app flow.",
-      "when_not_to_use": "Writing code, or building the site — use frontend-dev.",
-      "path": "skills/ui-design/SKILL.md"
+      "name": "accessibility-engineering",
+      "title": "Accessibility Engineering",
+      "category": "UI & frontend",
+      "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking…",
+      "triggers": "accessibility, WCAG, a11y, screen reader, contrast, keyboard navigation, audit page accessibility",
+      "when_to_use": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y…",
+      "when_not_to_use": "Not for non-UI work; not a substitute for testing with real assistive-tech users.",
+      "path": "skills/accessibility-engineering/SKILL.md"
     },
     {
-      "name": "frontend-dev",
-      "title": "Frontend Development",
-      "description": "Build or fix website front ends in HTML, CSS, JS or React.",
-      "trigger_keywords": [
-        "build website",
-        "frontend",
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React",
-        "responsive",
-        "component",
-        "fix layout",
-        "web page code"
-      ],
-      "when_to_use": "Building or fixing a front end, component, or layout bug.",
-      "when_not_to_use": "Backend, database, or deployment — use web-dev / deployment.",
-      "path": "skills/frontend-dev/SKILL.md"
+      "name": "api-and-interface-design",
+      "title": "Api And Interface Design",
+      "category": "Coding & dev",
+      "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing…",
+      "triggers": "API design, REST, GraphQL, interface design, endpoint design, type contracts, module boundaries",
+      "when_to_use": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or…",
+      "when_not_to_use": "Not for implementing an API; use only when designing its interface.",
+      "path": "skills/api-and-interface-design/SKILL.md"
     },
     {
-      "name": "landing-pages",
-      "title": "Landing Pages",
-      "description": "Make a landing or sales page that converts visitors.",
-      "trigger_keywords": [
-        "landing page",
-        "sales page",
-        "signup page",
-        "hero section",
-        "conversion",
-        "waitlist page"
-      ],
-      "when_to_use": "Making a page whose job is signups, sales, or enquiries.",
-      "when_not_to_use": "A full web app or a blog post — use web-dev / copywriting.",
-      "path": "skills/landing-pages/SKILL.md"
+      "name": "blitz-seo",
+      "title": "Blitz Seo",
+      "category": "Marketing & SEO",
+      "description": "Plan a 30-day SEO sprint for one existing commercial page with search-intent checks, relevant internal links, first-hand evidence and change tracking.",
+      "triggers": "SEO sprint, 30-day SEO, rank a page, search intent, commercial page SEO",
+      "when_to_use": "Plan a 30-day SEO sprint for one existing commercial page with search-intent checks, relevant internal links, first-hand evidence and change tracking.",
+      "when_not_to_use": "Not for brand-new pages with no search data; one page at a time.",
+      "path": "skills/blitz-seo/SKILL.md"
     },
     {
-      "name": "video-editing",
-      "title": "Video Editing",
-      "description": "Cut, pace, caption and export video for YouTube, Shorts or Reels.",
-      "trigger_keywords": [
-        "edit video",
-        "cut footage",
-        "video cut",
-        "transitions",
-        "captions on video",
-        "reel",
-        "shorts edit",
-        "export video",
-        "colour grade video"
-      ],
-      "when_to_use": "Cutting footage into a finished video, reel, or short.",
-      "when_not_to_use": "Writing the script or dubbing — use video-scripting / dubbing-subtitles.",
-      "path": "skills/video-editing/SKILL.md"
+      "name": "boring-marketing-keyword-research",
+      "title": "Boring Marketing Keyword Research",
+      "category": "Marketing & SEO",
+      "description": "Organize search queries into topic families, intent and prioritized content briefs.",
+      "triggers": "keyword research, keywords, search queries, topic families, content briefs, search intent",
+      "when_to_use": "Organize search queries into topic families, intent and prioritized content briefs.",
+      "when_not_to_use": "Not for writing the content itself; research and briefs only.",
+      "path": "skills/boring-marketing-keyword-research/SKILL.md"
     },
     {
-      "name": "video-scripting",
-      "title": "Video Scripting",
-      "description": "Write scripts, narration and storyboards for video.",
-      "trigger_keywords": [
-        "video script",
-        "narration",
-        "storyboard",
-        "write script",
-        "video hook",
-        "voiceover script",
-        "documentary script"
-      ],
-      "when_to_use": "Writing a script, narration, or hook before filming or narrating.",
-      "when_not_to_use": "Editing finished footage — use video-editing.",
-      "path": "skills/video-scripting/SKILL.md"
+      "name": "boring-marketing-seo-content",
+      "title": "Boring Marketing Seo Content",
+      "category": "Marketing & SEO",
+      "description": "Draft or refresh search content using intent, firsthand evidence and citation gaps.",
+      "triggers": "SEO content, search content, write for search, intent, citations, refresh content",
+      "when_to_use": "Draft or refresh search content using intent, firsthand evidence and citation gaps.",
+      "when_not_to_use": "Not for content with no search intent; needs firsthand evidence.",
+      "path": "skills/boring-marketing-seo-content/SKILL.md"
     },
     {
-      "name": "dubbing-subtitles",
-      "title": "Dubbing & Subtitles",
-      "description": "Dub audio and add timed subtitles/captions (SRT/VTT).",
-      "trigger_keywords": [
-        "dub",
-        "dubbing",
-        "subtitles",
-        "captions",
-        "SRT",
-        "translate video",
-        "subtitle file",
-        "add captions"
-      ],
-      "when_to_use": "Adding subtitles, captions, or a dubbed track to a video.",
-      "when_not_to_use": "Transcribing only, with no translation — use transcription.",
-      "path": "skills/dubbing-subtitles/SKILL.md"
+      "name": "boring-marketing-site-audit",
+      "title": "Boring Marketing Site Audit",
+      "category": "Marketing & SEO",
+      "description": "Crawl a site and prioritize technical SEO fixes. Use to check robots.txt, sitemaps, noindex, duplicate pages, broken links, metadata, page speed, and AI crawler access.",
+      "triggers": "site audit, SEO audit, robots.txt, sitemap, broken links, page speed, crawl site, technical SEO",
+      "when_to_use": "Crawl a site and prioritize technical SEO fixes. Use to check robots.txt, sitemaps, noindex, duplicate pages, broken links, metadata, page speed, and AI crawler access.",
+      "when_not_to_use": "Not for writing content; audit and prioritised fixes only.",
+      "path": "skills/boring-marketing-site-audit/SKILL.md"
     },
     {
-      "name": "youtube-creator",
-      "title": "YouTube Creator",
-      "description": "Plan, publish and grow a YouTube channel.",
-      "trigger_keywords": [
-        "YouTube",
-        "youtube channel",
-        "grow channel",
-        "video title",
-        "upload video",
-        "channel strategy",
-        "youtube growth"
-      ],
-      "when_to_use": "Planning uploads, titles, or channel growth.",
-      "when_not_to_use": "Editing the video itself — use video-editing; thumbnails — use thumbnails.",
-      "path": "skills/youtube-creator/SKILL.md"
+      "name": "boring-marketing-start-here",
+      "title": "Boring Marketing Start Here",
+      "category": "Marketing & SEO",
+      "description": "Build project marketing context from business evidence and route work to a matching skill.",
+      "triggers": "marketing plan, marketing context, start marketing, route marketing work, business evidence",
+      "when_to_use": "Build project marketing context from business evidence and route work to a matching skill.",
+      "when_not_to_use": "Not a single-task skill; it routes work to the right marketing skill.",
+      "path": "skills/boring-marketing-start-here/SKILL.md"
     },
     {
-      "name": "podcast-production",
-      "title": "Podcast Production",
-      "description": "Plan, record, edit and publish a podcast episode.",
-      "trigger_keywords": [
-        "podcast",
-        "audio show",
-        "record episode",
-        "podcast episode",
-        "publish podcast"
-      ],
-      "when_to_use": "Producing a podcast or narrated audio episode from idea to publish.",
-      "when_not_to_use": "A video, or a written article — use video-scripting / documents.",
-      "path": "skills/podcast-production/SKILL.md"
+      "name": "brainstorming",
+      "title": "Brainstorming",
+      "category": "Coding & dev",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+      "triggers": "brainstorm, new feature, new idea, creative work, plan something new, think before coding",
+      "when_to_use": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business…",
+      "when_not_to_use": "Not for executing an existing plan; ideation only.",
+      "path": "skills/brainstorming/SKILL.md"
     },
     {
-      "name": "photo-editing",
-      "title": "Photo Editing",
-      "description": "Retouch, colour-correct, crop and prepare photos.",
-      "trigger_keywords": [
-        "edit photo",
-        "retouch",
-        "remove background",
-        "colour correct photo",
-        "crop photo",
-        "resize image",
-        "fix photo"
-      ],
-      "when_to_use": "Cleaning up, fixing, or preparing a photo for web, print, or social.",
-      "when_not_to_use": "Generating a new image from scratch — use image-generation.",
-      "path": "skills/photo-editing/SKILL.md"
+      "name": "ci-cd-and-automation",
+      "title": "Ci Cd And Automation",
+      "category": "Coding & dev",
+      "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.",
+      "triggers": "CI/CD, pipeline, GitHub Actions, build pipeline, deploy pipeline, quality gates, automation",
+      "when_to_use": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment…",
+      "when_not_to_use": "Not for writing application code; pipelines and automation only.",
+      "path": "skills/ci-cd-and-automation/SKILL.md"
     },
     {
-      "name": "graphic-design",
-      "title": "Graphic Design",
-      "description": "Make logos, posters, banners, flyers and brand graphics.",
-      "trigger_keywords": [
-        "logo",
-        "poster",
-        "banner",
-        "flyer",
-        "graphic design",
-        "brand kit",
-        "social graphic",
-        "design a poster"
-      ],
-      "when_to_use": "Making a logo, poster, banner, or social graphic.",
-      "when_not_to_use": "A YouTube thumbnail specifically — use thumbnails.",
-      "path": "skills/graphic-design/SKILL.md"
+      "name": "claude-api",
+      "title": "Claude Api",
+      "category": "Data & AI",
+      "description": "|-",
+      "triggers": "Claude API, Anthropic SDK, model ids, pricing, streaming, tool use, MCP, caching, token counting",
+      "when_to_use": "|-",
+      "when_not_to_use": "Not for other LLM providers; Claude/Anthropic only.",
+      "path": "skills/claude-api/SKILL.md"
     },
     {
-      "name": "thumbnails",
-      "title": "Thumbnails",
-      "description": "Make a thumbnail that earns the click.",
-      "trigger_keywords": [
-        "thumbnail",
-        "youtube thumbnail",
-        "click thumbnail",
-        "thumbnail text"
-      ],
-      "when_to_use": "Making or improving a video thumbnail.",
-      "when_not_to_use": "A full poster or logo — use graphic-design.",
-      "path": "skills/thumbnails/SKILL.md"
+      "name": "code-review-and-quality",
+      "title": "Code Review And Quality",
+      "category": "Security & review",
+      "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it…",
+      "triggers": "code review, review code, review PR, review diff, code quality, review before merge",
+      "when_to_use": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple…",
+      "when_not_to_use": "Not for writing the code; review only.",
+      "path": "skills/code-review-and-quality/SKILL.md"
     },
     {
-      "name": "product-shots",
-      "title": "Product Shots",
-      "description": "Clean up photos of a product to sell.",
-      "trigger_keywords": [
-        "product photo",
-        "listing photo",
-        "product shot",
-        "sell photo",
-        "clean product image"
-      ],
-      "when_to_use": "Preparing product photos for a listing, shop, or ad.",
-      "when_not_to_use": "A lifestyle photo or a logo — use photo-editing / graphic-design.",
-      "path": "skills/product-shots/SKILL.md"
+      "name": "deep-research",
+      "title": "Deep Research",
+      "category": "Research",
+      "description": "Run autonomous research tasks that plan, search, read, and synthesize information into comprehensive reports.",
+      "triggers": "deep research, research report, autonomous research, search and synthesise, research a topic",
+      "when_to_use": "Run autonomous research tasks that plan, search, read, and synthesize information into comprehensive reports.",
+      "when_not_to_use": "Not for quick factual lookups; full research tasks only.",
+      "path": "skills/deep-research/SKILL.md"
     },
     {
-      "name": "image-generation",
-      "title": "Image Generation",
-      "description": "Generate images with an AI image model.",
-      "trigger_keywords": [
-        "generate image",
-        "AI image",
-        "AI art",
-        "illustration",
-        "image prompt",
-        "create an image"
-      ],
-      "when_to_use": "Generating an illustration, background, or concept image.",
-      "when_not_to_use": "Editing a real photo — use photo-editing.",
-      "path": "skills/image-generation/SKILL.md"
+      "name": "design",
+      "title": "Design",
+      "category": "UI & frontend",
+      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML…",
+      "triggers": "design, logo, brand identity, design tokens, banner, slides, icon, social photo, corporate identity",
+      "when_to_use": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP…",
+      "when_not_to_use": "Not for backend work; design and brand assets only.",
+      "path": "skills/design/SKILL.md"
     },
     {
-      "name": "python-dev",
-      "title": "Python Development",
-      "description": "Write, fix or improve Python scripts and tools.",
-      "trigger_keywords": [
-        "Python",
-        "python script",
-        "automate with python",
-        "parse file",
-        "python code",
-        "script"
-      ],
-      "when_to_use": "Writing or fixing a Python script, automation, or tool.",
-      "when_not_to_use": "A website or a model — use web-dev / ml-basics.",
-      "path": "skills/python-dev/SKILL.md"
+      "name": "docx",
+      "title": "Docx",
+      "category": "Documents",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx'…",
+      "triggers": "Word document, docx, create Word doc, edit Word doc, Word template, dotx",
+      "when_to_use": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document'…",
+      "when_not_to_use": "Not for PDFs or spreadsheets; Word files only.",
+      "path": "skills/docx/SKILL.md"
     },
     {
-      "name": "web-dev",
-      "title": "Web Development",
-      "description": "Build a full website or web app with backend and database.",
-      "trigger_keywords": [
-        "web app",
-        "build a website",
-        "full-stack",
-        "backend",
-        "database website",
-        "flask",
-        "next.js",
-        "web application"
-      ],
-      "when_to_use": "Building a web app with backend, database, or auth.",
-      "when_not_to_use": "A static landing page only — use landing-pages.",
-      "path": "skills/web-dev/SKILL.md"
+      "name": "doubt-driven-development",
+      "title": "Doubt Driven Development",
+      "category": "Coding & dev",
+      "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when…",
+      "triggers": "doubt, challenge decision, adversarial review, stress-test plan, second opinion on decision",
+      "when_to_use": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden…",
+      "when_not_to_use": "Not for trivial decisions; non-trivial, high-stakes calls only.",
+      "path": "skills/doubt-driven-development/SKILL.md"
     },
     {
-      "name": "api-integration",
-      "title": "API Integration",
-      "description": "Connect to third-party APIs: OAuth, webhooks, SDKs.",
-      "trigger_keywords": [
-        "API",
-        "connect API",
-        "OAuth",
-        "webhook",
-        "integrate service",
-        "third-party API",
-        "API key"
-      ],
-      "when_to_use": "Connecting an app to an external API or service.",
-      "when_not_to_use": "Building a website front end — use frontend-dev.",
-      "path": "skills/api-integration/SKILL.md"
+      "name": "frontend-design",
+      "title": "Frontend Design",
+      "category": "UI & frontend",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "triggers": "frontend design, UI design, visual design, aesthetic, typography, distinctive UI, not templated",
+      "when_to_use": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated…",
+      "when_not_to_use": "Not for backend or non-UI tasks.",
+      "path": "skills/frontend-design/SKILL.md"
     },
     {
-      "name": "debugging",
-      "title": "Debugging",
-      "description": "Find and fix a bug, error, or crash.",
-      "trigger_keywords": [
-        "bug",
-        "error",
-        "crash",
-        "not working",
-        "fix code",
-        "stack trace",
-        "debug"
-      ],
-      "when_to_use": "Finding the cause of an error, crash, or wrong output.",
-      "when_not_to_use": "Writing new code from scratch — use python-dev / web-dev.",
-      "path": "skills/debugging/SKILL.md"
+      "name": "frontend-ui-engineering",
+      "title": "Frontend Ui Engineering",
+      "category": "UI & frontend",
+      "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state…",
+      "triggers": "build UI, frontend, component, layout, responsive, accessible UI, production UI",
+      "when_to_use": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility…",
+      "when_not_to_use": "Not for design direction alone; building interfaces.",
+      "path": "skills/frontend-ui-engineering/SKILL.md"
     },
     {
-      "name": "code-review",
-      "title": "Code Review",
-      "description": "Review code for quality, security and readability.",
-      "trigger_keywords": [
-        "review code",
-        "code review",
-        "check code",
-        "refactor",
-        "is this code good"
-      ],
-      "when_to_use": "Reviewing a PR or file before it ships.",
-      "when_not_to_use": "Fixing a specific error — use debugging.",
-      "path": "skills/code-review/SKILL.md"
+      "name": "git-workflow-and-versioning",
+      "title": "Git Workflow And Versioning",
+      "category": "Coding & dev",
+      "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing…",
+      "triggers": "git, commit, branch, merge conflict, pull request, changelog, release, version, tag",
+      "when_to_use": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits…",
+      "when_not_to_use": "Not for code itself; workflow and versioning only.",
+      "path": "skills/git-workflow-and-versioning/SKILL.md"
     },
     {
-      "name": "testing",
-      "title": "Testing & QA",
-      "description": "Write tests and verify software works.",
-      "trigger_keywords": [
-        "write tests",
-        "unit test",
-        "test coverage",
-        "QA",
-        "test the app",
-        "verify it works"
-      ],
-      "when_to_use": "Writing tests or verifying a feature before shipping.",
-      "when_not_to_use": "Reviewing style only — use code-review.",
-      "path": "skills/testing/SKILL.md"
+      "name": "grilling",
+      "title": "Grilling",
+      "category": "Coding & dev",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "triggers": "grill, stress-test thinking, sharpen plan, interview me, challenge my idea",
+      "when_to_use": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "when_not_to_use": "Not for executing work; questioning and sharpening only.",
+      "path": "skills/grilling/SKILL.md"
     },
     {
-      "name": "git-github",
-      "title": "Git & GitHub",
-      "description": "Commits, branches, pull requests, merge conflicts, repos.",
-      "trigger_keywords": [
-        "git",
-        "github",
-        "commit",
-        "branch",
-        "merge conflict",
-        "pull request",
-        "push to github",
-        "repo"
-      ],
-      "when_to_use": "Working with git history, branches, or GitHub.",
-      "when_not_to_use": "Creating a repo from an agent (often blocked) — create it in the browser first.",
-      "path": "skills/git-github/SKILL.md"
+      "name": "hyperframes",
+      "title": "Hyperframes",
+      "category": "Video & media",
+      "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds…",
+      "triggers": "video, edit video, make video, HTML to video, render MP4, launch film, explainer, vertical clip, captions",
+      "when_to_use": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions…",
+      "when_not_to_use": "Not for audio-only or non-video work.",
+      "path": "skills/hyperframes/SKILL.md"
     },
     {
-      "name": "deployment",
-      "title": "Deployment & Hosting",
-      "description": "Put a site or app live: hosting, domains, DNS, CI/CD.",
-      "trigger_keywords": [
-        "deploy",
-        "hosting",
-        "domain",
-        "DNS",
-        "go live",
-        "vercel",
-        "deploy failed",
-        "site is down"
-      ],
-      "when_to_use": "Putting a site live or fixing a broken deploy.",
-      "when_not_to_use": "Writing the site itself — use web-dev / frontend-dev.",
-      "path": "skills/deployment/SKILL.md"
+      "name": "hyperframes-registry",
+      "title": "Hyperframes Registry",
+      "category": "Video & media",
+      "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named…",
+      "triggers": "video blocks, transitions, kinetic type, captions, charts, video components, ready-made visuals",
+      "when_to_use": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before…",
+      "when_not_to_use": "Not for building visuals from scratch; use ready-made blocks first.",
+      "path": "skills/hyperframes-registry/SKILL.md"
     },
     {
-      "name": "data-analysis",
-      "title": "Data Analysis",
-      "description": "Clean data, find patterns, chart and answer with numbers.",
-      "trigger_keywords": [
-        "analyse data",
-        "data analysis",
-        "CSV",
-        "chart",
-        "statistics",
-        "spreadsheet data",
-        "insight from data"
-      ],
-      "when_to_use": "Answering a question from data or cleaning a dataset.",
-      "when_not_to_use": "Training a model — use ml-basics.",
-      "path": "skills/data-analysis/SKILL.md"
+      "name": "impeccable",
+      "title": "Impeccable",
+      "category": "UI & frontend",
+      "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
+      "triggers": "design audit, critique UI, polish UI, redesign, bolder, quieter, design system, DESIGN.md",
+      "when_to_use": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
+      "when_not_to_use": "Not for backend-only or non-UI tasks.",
+      "path": "skills/impeccable/SKILL.md"
     },
     {
-      "name": "ml-basics",
-      "title": "Machine Learning Basics",
-      "description": "Train and evaluate an ML model.",
-      "trigger_keywords": [
-        "machine learning",
-        "train a model",
-        "classification",
-        "prediction",
-        "ML model",
-        "regression"
-      ],
-      "when_to_use": "Training, choosing, or evaluating a machine learning model.",
-      "when_not_to_use": "A chatbot or LLM app — use llm-apps.",
-      "path": "skills/ml-basics/SKILL.md"
+      "name": "incremental-implementation",
+      "title": "Incremental Implementation",
+      "category": "Coding & dev",
+      "description": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a plan. Use when rolling a change out behind…",
+      "triggers": "implement incrementally, thin slices, small verifiable steps, feature flag rollout",
+      "when_to_use": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a plan. Use when rolling…",
+      "when_not_to_use": "Not for one-shot rewrites; incremental delivery.",
+      "path": "skills/incremental-implementation/SKILL.md"
     },
     {
-      "name": "llm-apps",
-      "title": "LLM Apps & RAG Chatbots",
-      "description": "Build chatbots over documents (RAG) and LLM apps.",
-      "trigger_keywords": [
-        "chatbot",
-        "RAG",
-        "LLM app",
-        "AI agent",
-        "chatbot over PDFs",
-        "embeddings",
-        "vector search"
-      ],
-      "when_to_use": "Building a chatbot that answers from the user's own documents.",
-      "when_not_to_use": "A plain ML classifier — use ml-basics.",
-      "path": "skills/llm-apps/SKILL.md"
+      "name": "interview-me",
+      "title": "Interview Me",
+      "category": "Coding & dev",
+      "description": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an ask is…",
+      "triggers": "interview me, clarify, what do I actually want, underspecified, grill me, are we sure",
+      "when_to_use": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when…",
+      "when_not_to_use": "Not when the ask is already fully specified.",
+      "path": "skills/interview-me/SKILL.md"
     },
     {
-      "name": "prompt-engineering",
-      "title": "Prompt Engineering",
-      "description": "Write and improve prompts for LLMs.",
-      "trigger_keywords": [
-        "prompt",
-        "prompt engineering",
-        "system prompt",
-        "better prompt",
-        "write a prompt"
-      ],
-      "when_to_use": "Writing or fixing a prompt for an LLM.",
-      "when_not_to_use": "Generating an image prompt — use image-generation.",
-      "path": "skills/prompt-engineering/SKILL.md"
+      "name": "literature-review",
+      "title": "Literature Review",
+      "category": "Research",
+      "description": "Conducts systematic, scoping, and narrative literature reviews using PubMed, arXiv, bioRxiv, Semantic Scholar, and other appropriate sources. Use for research synthesis, reproducible literature searches, screening…",
+      "triggers": "literature review, systematic review, PubMed, arXiv, research synthesis, screening papers",
+      "when_to_use": "Conducts systematic, scoping, and narrative literature reviews using PubMed, arXiv, bioRxiv, Semantic Scholar, and other appropriate sources. Use for research synthesis, reproducible literature…",
+      "when_not_to_use": "Not for a single paper lookup; review-scale synthesis.",
+      "path": "skills/literature-review/SKILL.md"
     },
     {
-      "name": "transcription",
-      "title": "Transcription",
-      "description": "Transcribe audio/video to text.",
-      "trigger_keywords": [
-        "transcribe",
-        "transcription",
-        "speech to text",
-        "transcript",
-        "meeting transcript"
-      ],
-      "when_to_use": "Turning audio or video into a written transcript.",
-      "when_not_to_use": "Adding subtitles to a video — use dubbing-subtitles.",
-      "path": "skills/transcription/SKILL.md"
+      "name": "llm-evaluation",
+      "title": "Llm Evaluation",
+      "category": "Data & AI",
+      "description": "Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. Use when testing LLM performance, measuring AI application quality, or establishing…",
+      "triggers": "LLM eval, evaluate model, eval harness, benchmark LLM, RAG eval, agent eval",
+      "when_to_use": "Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. Use when testing LLM performance, measuring AI application quality, or…",
+      "when_not_to_use": "Not for training a model; evaluation only.",
+      "path": "skills/llm-evaluation/SKILL.md"
     },
     {
-      "name": "documents",
-      "title": "Documents",
-      "description": "Read, write and revise Word/PDF/Markdown documents.",
-      "trigger_keywords": [
-        "document",
-        "report",
-        "letter",
-        "Word",
-        "PDF",
-        "write a report",
-        "contract",
-        "proposal"
-      ],
-      "when_to_use": "Writing, editing, or reading a long document.",
-      "when_not_to_use": "A spreadsheet or a deck — use spreadsheets / presentations.",
-      "path": "skills/documents/SKILL.md"
+      "name": "master-pitcher",
+      "title": "Master Pitcher",
+      "category": "Marketing & SEO",
+      "description": "Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ranked fixes and placement violations.",
+      "triggers": "pitch deck, pitch, VC pitch, audit deck, startup pitch, investor deck",
+      "when_to_use": "Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ranked fixes and placement violations.",
+      "when_not_to_use": "Not for general presentations; pitch decks only.",
+      "path": "skills/master-pitcher/SKILL.md"
     },
     {
-      "name": "spreadsheets",
-      "title": "Spreadsheets",
-      "description": "Build and fix Excel/Sheets: budgets, trackers, formulas.",
-      "trigger_keywords": [
-        "spreadsheet",
-        "Excel",
-        "Google Sheets",
-        "formula",
-        "budget sheet",
-        "tracker",
-        "pivot table"
-      ],
-      "when_to_use": "Building or fixing a spreadsheet with calculations.",
-      "when_not_to_use": "Analysing data in code — use data-analysis.",
-      "path": "skills/spreadsheets/SKILL.md"
+      "name": "mcp-builder",
+      "title": "Mcp Builder",
+      "category": "Data & AI",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services…",
+      "triggers": "MCP server, Model Context Protocol, build MCP, MCP tools, wrap API for Claude",
+      "when_to_use": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate…",
+      "when_not_to_use": "Not for using an MCP server; building one.",
+      "path": "skills/mcp-builder/SKILL.md"
     },
     {
-      "name": "presentations",
-      "title": "Presentations",
-      "description": "Make slides and decks for a talk or pitch.",
-      "trigger_keywords": [
-        "slides",
-        "presentation",
-        "deck",
-        "pitch deck",
-        "PowerPoint",
-        "make slides"
-      ],
-      "when_to_use": "Making or fixing a slide deck.",
-      "when_not_to_use": "A written report — use documents.",
-      "path": "skills/presentations/SKILL.md"
+      "name": "media-use",
+      "title": "Media Use",
+      "category": "Video & media",
+      "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix…",
+      "triggers": "video media, music, sound effects, images, voiceover, avatar, footage, colour grade, video assets",
+      "when_to_use": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free…",
+      "when_not_to_use": "Not for the edit itself; sourcing and preparing media.",
+      "path": "skills/media-use/SKILL.md"
     },
     {
-      "name": "resume-cv",
-      "title": "Resume & CV",
-      "description": "Write a CV, resume, cover letter, or LinkedIn profile.",
-      "trigger_keywords": [
-        "CV",
-        "resume",
-        "cover letter",
-        "job application",
-        "LinkedIn profile",
-        "apply for a job"
-      ],
-      "when_to_use": "Applying for a job or internship.",
-      "when_not_to_use": "Interview prep only — say so and use general best practice.",
-      "path": "skills/resume-cv/SKILL.md"
+      "name": "mle-workflow",
+      "title": "Mle Workflow",
+      "category": "Data & AI",
+      "description": "Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and rollback. Use when building, reviewing, or hardening ML systems beyond one-off…",
+      "triggers": "ML workflow, machine learning experiment, ML pipeline, train model, ML project workflow",
+      "when_to_use": "Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and rollback. Use when building, reviewing, or hardening ML…",
+      "when_not_to_use": "Not for a single model call; end-to-end ML work.",
+      "path": "skills/mle-workflow/SKILL.md"
     },
     {
-      "name": "copywriting",
-      "title": "Copywriting",
-      "description": "Write words that sell: ad copy, product descriptions, headlines.",
-      "trigger_keywords": [
-        "copywriting",
-        "ad copy",
-        "product description",
-        "headline",
-        "tagline",
-        "sales copy",
-        "write to sell"
-      ],
-      "when_to_use": "Writing persuasive copy for a product, page, or ad.",
-      "when_not_to_use": "A video script — use video-scripting.",
-      "path": "skills/copywriting/SKILL.md"
+      "name": "paper-lookup",
+      "title": "Paper Lookup",
+      "category": "Research",
+      "description": "Searches 18 scholarly APIs for papers, preprints, citations, open-access full text, repository records, and journal OA status, and returns results with reproducible provenance. Covers PubMed, PMC, Europe PMC, bioRxiv…",
+      "triggers": "find paper, search papers, PubMed, arXiv, citations, open access, scholarly search",
+      "when_to_use": "Searches 18 scholarly APIs for papers, preprints, citations, open-access full text, repository records, and journal OA status, and returns results with reproducible provenance. Covers PubMed, PMC…",
+      "when_not_to_use": "Not for writing the paper; finding and verifying sources.",
+      "path": "skills/paper-lookup/SKILL.md"
     },
     {
-      "name": "translation",
-      "title": "Translation",
-      "description": "Translate text between languages.",
-      "trigger_keywords": [
-        "translate",
-        "translation",
-        "Urdu to English",
-        "English to Urdu",
-        "localise"
-      ],
-      "when_to_use": "Translating text or localising content.",
-      "when_not_to_use": "Dubbing a video — use dubbing-subtitles.",
-      "path": "skills/translation/SKILL.md"
+      "name": "pdf",
+      "title": "Pdf",
+      "category": "Documents",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding…",
+      "triggers": "PDF, read PDF, edit PDF, merge PDF, split PDF, OCR, fill PDF form, extract tables PDF",
+      "when_to_use": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart…",
+      "when_not_to_use": "Not for Word or spreadsheet files; PDFs only.",
+      "path": "skills/pdf/SKILL.md"
     },
     {
-      "name": "social-media",
-      "title": "Social Media",
-      "description": "Plan posts, reels, captions and growth for social accounts.",
-      "trigger_keywords": [
-        "Instagram",
-        "TikTok",
-        "social media post",
-        "content calendar",
-        "grow Instagram",
-        "reel idea",
-        "caption"
-      ],
-      "when_to_use": "Planning or making social content and growing an account.",
-      "when_not_to_use": "Running paid ads — use ads; a YouTube channel — use youtube-creator.",
-      "path": "skills/social-media/SKILL.md"
+      "name": "performance-optimization",
+      "title": "Performance Optimization",
+      "category": "Coding & dev",
+      "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement…",
+      "triggers": "performance, slow code, optimise, Core Web Vitals, load time, N+1 query, profiling",
+      "when_to_use": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load…",
+      "when_not_to_use": "Not for feature work; performance only.",
+      "path": "skills/performance-optimization/SKILL.md"
     },
     {
-      "name": "seo",
-      "title": "SEO",
-      "description": "Make pages rank on Google/Bing.",
-      "trigger_keywords": [
-        "SEO",
-        "rank on Google",
-        "keywords",
-        "backlinks",
-        "search ranking",
-        "sitemap",
-        "meta tags"
-      ],
-      "when_to_use": "Making a site or page findable in search.",
-      "when_not_to_use": "Writing ad copy — use copywriting.",
-      "path": "skills/seo/SKILL.md"
+      "name": "planning-and-task-breakdown",
+      "title": "Planning And Task Breakdown",
+      "category": "Coding & dev",
+      "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel…",
+      "triggers": "plan tasks, break down work, task breakdown, estimate scope, order tasks",
+      "when_to_use": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate…",
+      "when_not_to_use": "Not for writing a spec; breaking a spec into tasks.",
+      "path": "skills/planning-and-task-breakdown/SKILL.md"
     },
     {
-      "name": "email-marketing",
-      "title": "Email Marketing",
-      "description": "Send campaigns, newsletters and cold outreach.",
-      "trigger_keywords": [
-        "newsletter",
-        "email campaign",
-        "cold email",
-        "mailing list",
-        "drip email",
-        "email sequence"
-      ],
-      "when_to_use": "Sending a campaign, newsletter, or outreach sequence.",
-      "when_not_to_use": "Replying to one email — use email-management.",
-      "path": "skills/email-marketing/SKILL.md"
+      "name": "pptx",
+      "title": "Pptx",
+      "category": "Documents",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx…",
+      "triggers": "slides, PowerPoint, pptx, pitch deck, presentation, slide deck, create slides",
+      "when_to_use": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting…",
+      "when_not_to_use": "Not for documents or spreadsheets; slide decks only.",
+      "path": "skills/pptx/SKILL.md"
     },
     {
-      "name": "ads",
-      "title": "Advertising (Paid Ads)",
-      "description": "Run Facebook/Google/TikTok ads with a budget.",
-      "trigger_keywords": [
-        "ads",
-        "run ads",
-        "Facebook ads",
-        "Google ads",
-        "ad budget",
-        "targeting",
-        "ROAS"
-      ],
-      "when_to_use": "Running or planning a paid ad campaign.",
-      "when_not_to_use": "Organic social posts — use social-media.",
-      "path": "skills/ads/SKILL.md"
+      "name": "rag-implementation",
+      "title": "Rag Implementation",
+      "category": "Data & AI",
+      "description": "Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded AI, building document Q&A systems, or integrating LLMs with…",
+      "triggers": "RAG, chatbot, retrieval, embeddings, vector search, chatbot over documents",
+      "when_to_use": "Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded AI, building document Q&A systems, or…",
+      "when_not_to_use": "Not for a plain LLM call; retrieval-grounded apps.",
+      "path": "skills/rag-implementation/SKILL.md"
     },
     {
-      "name": "ecommerce",
-      "title": "E-Commerce",
-      "description": "Sell online: stores, listings, pricing, checkout.",
-      "trigger_keywords": [
-        "online store",
-        "Shopify",
-        "sell online",
-        "product listing",
-        "ecommerce",
-        "open a shop"
-      ],
-      "when_to_use": "Starting a store or listing products for sale.",
-      "when_not_to_use": "Freelancing services — use freelancing.",
-      "path": "skills/ecommerce/SKILL.md"
+      "name": "scikit-learn",
+      "title": "Scikit Learn",
+      "category": "Data & AI",
+      "description": "Supports machine learning in Python with scikit-learn. Applies when working with supervised learning (classification, regression), unsupervised learning (clustering, dimensionality reduction), model evaluation…",
+      "triggers": "scikit-learn, classification, regression, clustering, ML pipeline, model evaluation, sklearn",
+      "when_to_use": "Supports machine learning in Python with scikit-learn. Applies when working with supervised learning (classification, regression), unsupervised learning (clustering, dimensionality reduction), model…",
+      "when_not_to_use": "Not for deep learning; classical ML with scikit-learn.",
+      "path": "skills/scikit-learn/SKILL.md"
     },
     {
-      "name": "freelancing",
-      "title": "Freelancing & Fiverr",
-      "description": "Find clients, write gigs and proposals, price work.",
-      "trigger_keywords": [
-        "Fiverr",
-        "Upwork",
-        "freelance",
-        "freelancing",
-        "gig",
-        "proposal",
-        "find clients"
-      ],
-      "when_to_use": "Freelancing: gigs, proposals, pricing, clients.",
-      "when_not_to_use": "Selling physical products — use ecommerce.",
-      "path": "skills/freelancing/SKILL.md"
+      "name": "security-and-hardening",
+      "title": "Security And Hardening",
+      "category": "Security & review",
+      "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe…",
+      "triggers": "security, harden, vulnerability, OWASP, auth, input validation, audit dependencies, XSS, SQL injection",
+      "when_to_use": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a…",
+      "when_not_to_use": "Not for feature work; security audit and hardening.",
+      "path": "skills/security-and-hardening/SKILL.md"
     },
     {
-      "name": "scheduling",
-      "title": "Scheduling & Calendar",
-      "description": "Find a time and book meetings across timezones.",
-      "trigger_keywords": [
-        "schedule",
-        "meeting",
-        "calendar",
-        "book a meeting",
-        "find a time",
-        "invite",
-        "timezone meeting"
-      ],
-      "when_to_use": "Scheduling a meeting or finding a time that works.",
-      "when_not_to_use": "Managing tasks — use task-management.",
-      "path": "skills/scheduling/SKILL.md"
+      "name": "skill-creator",
+      "title": "Skill Creator",
+      "category": "Coding & dev",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill…",
+      "triggers": "create skill, make skill, improve skill, skill eval, write a skill, optimise skill",
+      "when_to_use": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a…",
+      "when_not_to_use": "Not for using a skill; creating or improving one.",
+      "path": "skills/skill-creator/SKILL.md"
     },
     {
-      "name": "email-management",
-      "title": "Email Management",
-      "description": "Read, triage, draft and reply to email.",
-      "trigger_keywords": [
-        "email",
-        "inbox",
-        "reply to email",
-        "draft email",
-        "read my email",
-        "triage email"
-      ],
-      "when_to_use": "Reading, triaging, or replying to email.",
-      "when_not_to_use": "A marketing campaign — use email-marketing.",
-      "path": "skills/email-management/SKILL.md"
+      "name": "source-driven-development",
+      "title": "Source Driven Development",
+      "category": "Coding & dev",
+      "description": "Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, source-cited code free from…",
+      "triggers": "official docs, source-cited code, verify against docs, framework docs, authoritative code",
+      "when_to_use": "Grounds every implementation decision in official documentation. Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, source-cited…",
+      "when_not_to_use": "Not for exploratory coding; docs-grounded implementation.",
+      "path": "skills/source-driven-development/SKILL.md"
     },
     {
-      "name": "task-management",
-      "title": "Task Management",
-      "description": "Organise work into clear next actions and priorities.",
-      "trigger_keywords": [
-        "to-do",
-        "tasks",
-        "organise work",
-        "priorities",
-        "task list",
-        "kanban"
-      ],
-      "when_to_use": "Organising work, priorities, or a project into tasks.",
-      "when_not_to_use": "Scheduling a meeting — use scheduling.",
-      "path": "skills/task-management/SKILL.md"
+      "name": "spec-driven-development",
+      "title": "Spec Driven Development",
+      "category": "Coding & dev",
+      "description": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when…",
+      "triggers": "spec, specification, PRD, requirements, spec before code, write spec",
+      "when_to_use": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and…",
+      "when_not_to_use": "Not for implementing; specifying first.",
+      "path": "skills/spec-driven-development/SKILL.md"
     },
     {
-      "name": "travel-planning",
-      "title": "Travel Planning",
-      "description": "Plan a trip: destination, itinerary, budget.",
-      "trigger_keywords": [
-        "plan a trip",
-        "itinerary",
-        "travel plan",
-        "holiday plan",
-        "where to go",
-        "trip plan"
-      ],
-      "when_to_use": "Planning a trip or itinerary.",
-      "when_not_to_use": "Booking the flight/hotel — use flight-hotel-booking.",
-      "path": "skills/travel-planning/SKILL.md"
+      "name": "subagent-driven-development",
+      "title": "Subagent Driven Development",
+      "category": "Coding & dev",
+      "description": "Use when executing implementation plans with independent tasks in the current session",
+      "triggers": "subagents, parallel agents, execute plan, delegate to subagents, multi-agent",
+      "when_to_use": "Use when executing implementation plans with independent tasks in the current session",
+      "when_not_to_use": "Not for single-session inline work; use executing a plan with subagents.",
+      "path": "skills/subagent-driven-development/SKILL.md"
     },
     {
-      "name": "flight-hotel-booking",
-      "title": "Flight & Hotel Booking",
-      "description": "Book flights and hotels, compare fares, check status.",
-      "trigger_keywords": [
-        "book a flight",
-        "book a hotel",
-        "cheapest flight",
-        "flight status",
-        "hotel booking",
-        "flight ticket"
-      ],
-      "when_to_use": "Booking a flight or hotel, or checking flight status.",
-      "when_not_to_use": "Planning the whole trip — use travel-planning.",
-      "path": "skills/flight-hotel-booking/SKILL.md"
+      "name": "systematic-debugging",
+      "title": "Systematic Debugging",
+      "category": "Coding & dev",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "triggers": "debug, bug, test failure, crash, diagnose bug, fix bug, unexpected behaviour",
+      "when_to_use": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "when_not_to_use": "Not for writing new features; diagnosis before fixes.",
+      "path": "skills/systematic-debugging/SKILL.md"
     },
     {
-      "name": "shopping",
-      "title": "Shopping",
-      "description": "Buy a product, compare prices, choose a gift.",
-      "trigger_keywords": [
-        "buy",
-        "shopping",
-        "compare prices",
-        "find a product",
-        "gift idea",
-        "best price",
-        "where to buy"
-      ],
-      "when_to_use": "Buying or choosing a product, or comparing prices.",
-      "when_not_to_use": "Ordering food — use food-ordering.",
-      "path": "skills/shopping/SKILL.md"
+      "name": "test-driven-development",
+      "title": "Test Driven Development",
+      "category": "Coding & dev",
+      "description": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when…",
+      "triggers": "TDD, test first, red-green-refactor, write tests first, failing test",
+      "when_to_use": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug…",
+      "when_not_to_use": "Not for code without tests; tests first, always.",
+      "path": "skills/test-driven-development/SKILL.md"
     },
     {
-      "name": "food-ordering",
-      "title": "Food Ordering",
-      "description": "Order food for delivery or pickup.",
-      "trigger_keywords": [
-        "order food",
-        "food delivery",
-        "takeaway",
-        "order a meal",
-        "restaurant delivery"
-      ],
-      "when_to_use": "Ordering a meal for delivery or pickup.",
-      "when_not_to_use": "Finding a restaurant to visit — use general best practice.",
-      "path": "skills/food-ordering/SKILL.md"
+      "name": "verification-before-completion",
+      "title": "Verification Before Completion",
+      "category": "Coding & dev",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions…",
+      "triggers": "verify, done, complete, passing, check before claiming done, evidence, confirm it works",
+      "when_to_use": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims…",
+      "when_not_to_use": "Not a substitute for the work itself; verify before claiming completion.",
+      "path": "skills/verification-before-completion/SKILL.md"
     },
     {
-      "name": "fitness",
-      "title": "Fitness & Health",
-      "description": "Plan workouts and track fitness, sleep and health.",
-      "trigger_keywords": [
-        "workout",
-        "fitness",
-        "exercise",
-        "diet",
-        "health",
-        "sleep",
-        "training plan",
-        "gym"
-      ],
-      "when_to_use": "Planning a workout or tracking fitness and health.",
-      "when_not_to_use": "Medical advice — see a clinician, this skill is general guidance only.",
-      "path": "skills/fitness/SKILL.md"
+      "name": "web-artifacts-builder",
+      "title": "Web Artifacts Builder",
+      "category": "UI & frontend",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or…",
+      "triggers": "web artifact, HTML artifact, React artifact, Tailwind, shadcn, interactive artifact",
+      "when_to_use": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state…",
+      "when_not_to_use": "Not for a full web app; single-file artifacts.",
+      "path": "skills/web-artifacts-builder/SKILL.md"
     },
     {
-      "name": "goals",
-      "title": "Goals & Habits",
-      "description": "Set goals, build habits, track progress.",
-      "trigger_keywords": [
-        "goal",
-        "habit",
-        "track progress",
-        "milestone",
-        "achieve goal",
-        "new habit"
-      ],
-      "when_to_use": "Setting a goal or habit and tracking progress.",
-      "when_not_to_use": "A daily to-do list — use task-management.",
-      "path": "skills/goals/SKILL.md"
+      "name": "webapp-testing",
+      "title": "Webapp Testing",
+      "category": "Security & review",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "triggers": "test web app, Playwright, browser test, screenshot, UI test, verify site, browser logs",
+      "when_to_use": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser…",
+      "when_not_to_use": "Not for unit tests; live web-app testing.",
+      "path": "skills/webapp-testing/SKILL.md"
     },
     {
-      "name": "meeting-follow-up",
-      "title": "Meeting Follow-Up",
-      "description": "Turn meeting notes into decisions and action items.",
-      "trigger_keywords": [
-        "meeting notes",
-        "follow up",
-        "meeting recap",
-        "action items",
-        "meeting summary"
-      ],
-      "when_to_use": "Turning a meeting into a recap with owners and dates.",
-      "when_not_to_use": "Transcribing the meeting — use transcription.",
-      "path": "skills/meeting-follow-up/SKILL.md"
+      "name": "writing-plans",
+      "title": "Writing Plans",
+      "category": "Coding & dev",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "triggers": "write plan, implementation plan, plan before code, multi-step plan",
+      "when_to_use": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "when_not_to_use": "Not for executing the plan; writing it first.",
+      "path": "skills/writing-plans/SKILL.md"
     },
     {
-      "name": "web-research",
-      "title": "Web Research",
-      "description": "Research a topic and gather reliable sources.",
-      "trigger_keywords": [
-        "research",
-        "research a topic",
-        "compare options",
-        "find sources",
-        "deep dive",
-        "investigate"
-      ],
-      "when_to_use": "Researching a topic or comparing options with evidence.",
-      "when_not_to_use": "Checking one claim true/false — use fact-checking.",
-      "path": "skills/web-research/SKILL.md"
+      "name": "writing-skills",
+      "title": "Writing Skills",
+      "category": "Coding & dev",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "triggers": "write skill, create skill, skill format, verify skill, skill testing",
+      "when_to_use": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "when_not_to_use": "Not for using a skill; authoring one.",
+      "path": "skills/writing-skills/SKILL.md"
     },
     {
-      "name": "fact-checking",
-      "title": "Fact-Checking",
-      "description": "Verify a claim against its primary source.",
-      "trigger_keywords": [
-        "is this true",
-        "fact check",
-        "verify",
-        "check this claim",
-        "is it real",
-        "true or false"
-      ],
-      "when_to_use": "Verifying a claim, number, date, or quote.",
-      "when_not_to_use": "General research — use web-research.",
-      "path": "skills/fact-checking/SKILL.md"
+      "name": "xlsx",
+      "title": "Xlsx",
+      "category": "Documents",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns…",
+      "triggers": "spreadsheet, Excel, xlsx, CSV, formulas, edit spreadsheet, read spreadsheet",
+      "when_to_use": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file…",
+      "when_not_to_use": "Not for Word or PDF files; spreadsheets only.",
+      "path": "skills/xlsx/SKILL.md"
     }
   ]
 }
