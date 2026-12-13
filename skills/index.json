@@ -1,0 +1,836 @@
+{
+  "registry": "all-skills",
+  "version": 1,
+  "how_to_route": "Read this file only. Match the prompt against trigger_keywords, pick the top 1-3 skills by keyword + object match, then read only those SKILL.md files. Do NOT scan all skill folders.",
+  "skills": [
+    {
+      "name": "ui-design",
+      "title": "UI / UX Design",
+      "description": "Design interfaces, layouts, wireframes, colours and user flows.",
+      "trigger_keywords": [
+        "design UI",
+        "layout",
+        "wireframe",
+        "mockup",
+        "colour scheme",
+        "typography",
+        "user flow",
+        "app screen",
+        "redesign interface"
+      ],
+      "when_to_use": "Designing or redesigning a screen, page, or app flow.",
+      "when_not_to_use": "Writing code, or building the site — use frontend-dev.",
+      "path": "skills/ui-design/SKILL.md"
+    },
+    {
+      "name": "frontend-dev",
+      "title": "Frontend Development",
+      "description": "Build or fix website front ends in HTML, CSS, JS or React.",
+      "trigger_keywords": [
+        "build website",
+        "frontend",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "responsive",
+        "component",
+        "fix layout",
+        "web page code"
+      ],
+      "when_to_use": "Building or fixing a front end, component, or layout bug.",
+      "when_not_to_use": "Backend, database, or deployment — use web-dev / deployment.",
+      "path": "skills/frontend-dev/SKILL.md"
+    },
+    {
+      "name": "landing-pages",
+      "title": "Landing Pages",
+      "description": "Make a landing or sales page that converts visitors.",
+      "trigger_keywords": [
+        "landing page",
+        "sales page",
+        "signup page",
+        "hero section",
+        "conversion",
+        "waitlist page"
+      ],
+      "when_to_use": "Making a page whose job is signups, sales, or enquiries.",
+      "when_not_to_use": "A full web app or a blog post — use web-dev / copywriting.",
+      "path": "skills/landing-pages/SKILL.md"
+    },
+    {
+      "name": "video-editing",
+      "title": "Video Editing",
+      "description": "Cut, pace, caption and export video for YouTube, Shorts or Reels.",
+      "trigger_keywords": [
+        "edit video",
+        "cut footage",
+        "video cut",
+        "transitions",
+        "captions on video",
+        "reel",
+        "shorts edit",
+        "export video",
+        "colour grade video"
+      ],
+      "when_to_use": "Cutting footage into a finished video, reel, or short.",
+      "when_not_to_use": "Writing the script or dubbing — use video-scripting / dubbing-subtitles.",
+      "path": "skills/video-editing/SKILL.md"
+    },
+    {
+      "name": "video-scripting",
+      "title": "Video Scripting",
+      "description": "Write scripts, narration and storyboards for video.",
+      "trigger_keywords": [
+        "video script",
+        "narration",
+        "storyboard",
+        "write script",
+        "video hook",
+        "voiceover script",
+        "documentary script"
+      ],
+      "when_to_use": "Writing a script, narration, or hook before filming or narrating.",
+      "when_not_to_use": "Editing finished footage — use video-editing.",
+      "path": "skills/video-scripting/SKILL.md"
+    },
+    {
+      "name": "dubbing-subtitles",
+      "title": "Dubbing & Subtitles",
+      "description": "Dub audio and add timed subtitles/captions (SRT/VTT).",
+      "trigger_keywords": [
+        "dub",
+        "dubbing",
+        "subtitles",
+        "captions",
+        "SRT",
+        "translate video",
+        "subtitle file",
+        "add captions"
+      ],
+      "when_to_use": "Adding subtitles, captions, or a dubbed track to a video.",
+      "when_not_to_use": "Transcribing only, with no translation — use transcription.",
+      "path": "skills/dubbing-subtitles/SKILL.md"
+    },
+    {
+      "name": "youtube-creator",
+      "title": "YouTube Creator",
+      "description": "Plan, publish and grow a YouTube channel.",
+      "trigger_keywords": [
+        "YouTube",
+        "youtube channel",
+        "grow channel",
+        "video title",
+        "upload video",
+        "channel strategy",
+        "youtube growth"
+      ],
+      "when_to_use": "Planning uploads, titles, or channel growth.",
+      "when_not_to_use": "Editing the video itself — use video-editing; thumbnails — use thumbnails.",
+      "path": "skills/youtube-creator/SKILL.md"
+    },
+    {
+      "name": "podcast-production",
+      "title": "Podcast Production",
+      "description": "Plan, record, edit and publish a podcast episode.",
+      "trigger_keywords": [
+        "podcast",
+        "audio show",
+        "record episode",
+        "podcast episode",
+        "publish podcast"
+      ],
+      "when_to_use": "Producing a podcast or narrated audio episode from idea to publish.",
+      "when_not_to_use": "A video, or a written article — use video-scripting / documents.",
+      "path": "skills/podcast-production/SKILL.md"
+    },
+    {
+      "name": "photo-editing",
+      "title": "Photo Editing",
+      "description": "Retouch, colour-correct, crop and prepare photos.",
+      "trigger_keywords": [
+        "edit photo",
+        "retouch",
+        "remove background",
+        "colour correct photo",
+        "crop photo",
+        "resize image",
+        "fix photo"
+      ],
+      "when_to_use": "Cleaning up, fixing, or preparing a photo for web, print, or social.",
+      "when_not_to_use": "Generating a new image from scratch — use image-generation.",
+      "path": "skills/photo-editing/SKILL.md"
+    },
+    {
+      "name": "graphic-design",
+      "title": "Graphic Design",
+      "description": "Make logos, posters, banners, flyers and brand graphics.",
+      "trigger_keywords": [
+        "logo",
+        "poster",
+        "banner",
+        "flyer",
+        "graphic design",
+        "brand kit",
+        "social graphic",
+        "design a poster"
+      ],
+      "when_to_use": "Making a logo, poster, banner, or social graphic.",
+      "when_not_to_use": "A YouTube thumbnail specifically — use thumbnails.",
+      "path": "skills/graphic-design/SKILL.md"
+    },
+    {
+      "name": "thumbnails",
+      "title": "Thumbnails",
+      "description": "Make a thumbnail that earns the click.",
+      "trigger_keywords": [
+        "thumbnail",
+        "youtube thumbnail",
+        "click thumbnail",
+        "thumbnail text"
+      ],
+      "when_to_use": "Making or improving a video thumbnail.",
+      "when_not_to_use": "A full poster or logo — use graphic-design.",
+      "path": "skills/thumbnails/SKILL.md"
+    },
+    {
+      "name": "product-shots",
+      "title": "Product Shots",
+      "description": "Clean up photos of a product to sell.",
+      "trigger_keywords": [
+        "product photo",
+        "listing photo",
+        "product shot",
+        "sell photo",
+        "clean product image"
+      ],
+      "when_to_use": "Preparing product photos for a listing, shop, or ad.",
+      "when_not_to_use": "A lifestyle photo or a logo — use photo-editing / graphic-design.",
+      "path": "skills/product-shots/SKILL.md"
+    },
+    {
+      "name": "image-generation",
+      "title": "Image Generation",
+      "description": "Generate images with an AI image model.",
+      "trigger_keywords": [
+        "generate image",
+        "AI image",
+        "AI art",
+        "illustration",
+        "image prompt",
+        "create an image"
+      ],
+      "when_to_use": "Generating an illustration, background, or concept image.",
+      "when_not_to_use": "Editing a real photo — use photo-editing.",
+      "path": "skills/image-generation/SKILL.md"
+    },
+    {
+      "name": "python-dev",
+      "title": "Python Development",
+      "description": "Write, fix or improve Python scripts and tools.",
+      "trigger_keywords": [
+        "Python",
+        "python script",
+        "automate with python",
+        "parse file",
+        "python code",
+        "script"
+      ],
+      "when_to_use": "Writing or fixing a Python script, automation, or tool.",
+      "when_not_to_use": "A website or a model — use web-dev / ml-basics.",
+      "path": "skills/python-dev/SKILL.md"
+    },
+    {
+      "name": "web-dev",
+      "title": "Web Development",
+      "description": "Build a full website or web app with backend and database.",
+      "trigger_keywords": [
+        "web app",
+        "build a website",
+        "full-stack",
+        "backend",
+        "database website",
+        "flask",
+        "next.js",
+        "web application"
+      ],
+      "when_to_use": "Building a web app with backend, database, or auth.",
+      "when_not_to_use": "A static landing page only — use landing-pages.",
+      "path": "skills/web-dev/SKILL.md"
+    },
+    {
+      "name": "api-integration",
+      "title": "API Integration",
+      "description": "Connect to third-party APIs: OAuth, webhooks, SDKs.",
+      "trigger_keywords": [
+        "API",
+        "connect API",
+        "OAuth",
+        "webhook",
+        "integrate service",
+        "third-party API",
+        "API key"
+      ],
+      "when_to_use": "Connecting an app to an external API or service.",
+      "when_not_to_use": "Building a website front end — use frontend-dev.",
+      "path": "skills/api-integration/SKILL.md"
+    },
+    {
+      "name": "debugging",
+      "title": "Debugging",
+      "description": "Find and fix a bug, error, or crash.",
+      "trigger_keywords": [
+        "bug",
+        "error",
+        "crash",
+        "not working",
+        "fix code",
+        "stack trace",
+        "debug"
+      ],
+      "when_to_use": "Finding the cause of an error, crash, or wrong output.",
+      "when_not_to_use": "Writing new code from scratch — use python-dev / web-dev.",
+      "path": "skills/debugging/SKILL.md"
+    },
+    {
+      "name": "code-review",
+      "title": "Code Review",
+      "description": "Review code for quality, security and readability.",
+      "trigger_keywords": [
+        "review code",
+        "code review",
+        "check code",
+        "refactor",
+        "is this code good"
+      ],
+      "when_to_use": "Reviewing a PR or file before it ships.",
+      "when_not_to_use": "Fixing a specific error — use debugging.",
+      "path": "skills/code-review/SKILL.md"
+    },
+    {
+      "name": "testing",
+      "title": "Testing & QA",
+      "description": "Write tests and verify software works.",
+      "trigger_keywords": [
+        "write tests",
+        "unit test",
+        "test coverage",
+        "QA",
+        "test the app",
+        "verify it works"
+      ],
+      "when_to_use": "Writing tests or verifying a feature before shipping.",
+      "when_not_to_use": "Reviewing style only — use code-review.",
+      "path": "skills/testing/SKILL.md"
+    },
+    {
+      "name": "git-github",
+      "title": "Git & GitHub",
+      "description": "Commits, branches, pull requests, merge conflicts, repos.",
+      "trigger_keywords": [
+        "git",
+        "github",
+        "commit",
+        "branch",
+        "merge conflict",
+        "pull request",
+        "push to github",
+        "repo"
+      ],
+      "when_to_use": "Working with git history, branches, or GitHub.",
+      "when_not_to_use": "Creating a repo from an agent (often blocked) — create it in the browser first.",
+      "path": "skills/git-github/SKILL.md"
+    },
+    {
+      "name": "deployment",
+      "title": "Deployment & Hosting",
+      "description": "Put a site or app live: hosting, domains, DNS, CI/CD.",
+      "trigger_keywords": [
+        "deploy",
+        "hosting",
+        "domain",
+        "DNS",
+        "go live",
+        "vercel",
+        "deploy failed",
+        "site is down"
+      ],
+      "when_to_use": "Putting a site live or fixing a broken deploy.",
+      "when_not_to_use": "Writing the site itself — use web-dev / frontend-dev.",
+      "path": "skills/deployment/SKILL.md"
+    },
+    {
+      "name": "data-analysis",
+      "title": "Data Analysis",
+      "description": "Clean data, find patterns, chart and answer with numbers.",
+      "trigger_keywords": [
+        "analyse data",
+        "data analysis",
+        "CSV",
+        "chart",
+        "statistics",
+        "spreadsheet data",
+        "insight from data"
+      ],
+      "when_to_use": "Answering a question from data or cleaning a dataset.",
+      "when_not_to_use": "Training a model — use ml-basics.",
+      "path": "skills/data-analysis/SKILL.md"
+    },
+    {
+      "name": "ml-basics",
+      "title": "Machine Learning Basics",
+      "description": "Train and evaluate an ML model.",
+      "trigger_keywords": [
+        "machine learning",
+        "train a model",
+        "classification",
+        "prediction",
+        "ML model",
+        "regression"
+      ],
+      "when_to_use": "Training, choosing, or evaluating a machine learning model.",
+      "when_not_to_use": "A chatbot or LLM app — use llm-apps.",
+      "path": "skills/ml-basics/SKILL.md"
+    },
+    {
+      "name": "llm-apps",
+      "title": "LLM Apps & RAG Chatbots",
+      "description": "Build chatbots over documents (RAG) and LLM apps.",
+      "trigger_keywords": [
+        "chatbot",
+        "RAG",
+        "LLM app",
+        "AI agent",
+        "chatbot over PDFs",
+        "embeddings",
+        "vector search"
+      ],
+      "when_to_use": "Building a chatbot that answers from the user's own documents.",
+      "when_not_to_use": "A plain ML classifier — use ml-basics.",
+      "path": "skills/llm-apps/SKILL.md"
+    },
+    {
+      "name": "prompt-engineering",
+      "title": "Prompt Engineering",
+      "description": "Write and improve prompts for LLMs.",
+      "trigger_keywords": [
+        "prompt",
+        "prompt engineering",
+        "system prompt",
+        "better prompt",
+        "write a prompt"
+      ],
+      "when_to_use": "Writing or fixing a prompt for an LLM.",
+      "when_not_to_use": "Generating an image prompt — use image-generation.",
+      "path": "skills/prompt-engineering/SKILL.md"
+    },
+    {
+      "name": "transcription",
+      "title": "Transcription",
+      "description": "Transcribe audio/video to text.",
+      "trigger_keywords": [
+        "transcribe",
+        "transcription",
+        "speech to text",
+        "transcript",
+        "meeting transcript"
+      ],
+      "when_to_use": "Turning audio or video into a written transcript.",
+      "when_not_to_use": "Adding subtitles to a video — use dubbing-subtitles.",
+      "path": "skills/transcription/SKILL.md"
+    },
+    {
+      "name": "documents",
+      "title": "Documents",
+      "description": "Read, write and revise Word/PDF/Markdown documents.",
+      "trigger_keywords": [
+        "document",
+        "report",
+        "letter",
+        "Word",
+        "PDF",
+        "write a report",
+        "contract",
+        "proposal"
+      ],
+      "when_to_use": "Writing, editing, or reading a long document.",
+      "when_not_to_use": "A spreadsheet or a deck — use spreadsheets / presentations.",
+      "path": "skills/documents/SKILL.md"
+    },
+    {
+      "name": "spreadsheets",
+      "title": "Spreadsheets",
+      "description": "Build and fix Excel/Sheets: budgets, trackers, formulas.",
+      "trigger_keywords": [
+        "spreadsheet",
+        "Excel",
+        "Google Sheets",
+        "formula",
+        "budget sheet",
+        "tracker",
+        "pivot table"
+      ],
+      "when_to_use": "Building or fixing a spreadsheet with calculations.",
+      "when_not_to_use": "Analysing data in code — use data-analysis.",
+      "path": "skills/spreadsheets/SKILL.md"
+    },
+    {
+      "name": "presentations",
+      "title": "Presentations",
+      "description": "Make slides and decks for a talk or pitch.",
+      "trigger_keywords": [
+        "slides",
+        "presentation",
+        "deck",
+        "pitch deck",
+        "PowerPoint",
+        "make slides"
+      ],
+      "when_to_use": "Making or fixing a slide deck.",
+      "when_not_to_use": "A written report — use documents.",
+      "path": "skills/presentations/SKILL.md"
+    },
+    {
+      "name": "resume-cv",
+      "title": "Resume & CV",
+      "description": "Write a CV, resume, cover letter, or LinkedIn profile.",
+      "trigger_keywords": [
+        "CV",
+        "resume",
+        "cover letter",
+        "job application",
+        "LinkedIn profile",
+        "apply for a job"
+      ],
+      "when_to_use": "Applying for a job or internship.",
+      "when_not_to_use": "Interview prep only — say so and use general best practice.",
+      "path": "skills/resume-cv/SKILL.md"
+    },
+    {
+      "name": "copywriting",
+      "title": "Copywriting",
+      "description": "Write words that sell: ad copy, product descriptions, headlines.",
+      "trigger_keywords": [
+        "copywriting",
+        "ad copy",
+        "product description",
+        "headline",
+        "tagline",
+        "sales copy",
+        "write to sell"
+      ],
+      "when_to_use": "Writing persuasive copy for a product, page, or ad.",
+      "when_not_to_use": "A video script — use video-scripting.",
+      "path": "skills/copywriting/SKILL.md"
+    },
+    {
+      "name": "translation",
+      "title": "Translation",
+      "description": "Translate text between languages.",
+      "trigger_keywords": [
+        "translate",
+        "translation",
+        "Urdu to English",
+        "English to Urdu",
+        "localise"
+      ],
+      "when_to_use": "Translating text or localising content.",
+      "when_not_to_use": "Dubbing a video — use dubbing-subtitles.",
+      "path": "skills/translation/SKILL.md"
+    },
+    {
+      "name": "social-media",
+      "title": "Social Media",
+      "description": "Plan posts, reels, captions and growth for social accounts.",
+      "trigger_keywords": [
+        "Instagram",
+        "TikTok",
+        "social media post",
+        "content calendar",
+        "grow Instagram",
+        "reel idea",
+        "caption"
+      ],
+      "when_to_use": "Planning or making social content and growing an account.",
+      "when_not_to_use": "Running paid ads — use ads; a YouTube channel — use youtube-creator.",
+      "path": "skills/social-media/SKILL.md"
+    },
+    {
+      "name": "seo",
+      "title": "SEO",
+      "description": "Make pages rank on Google/Bing.",
+      "trigger_keywords": [
+        "SEO",
+        "rank on Google",
+        "keywords",
+        "backlinks",
+        "search ranking",
+        "sitemap",
+        "meta tags"
+      ],
+      "when_to_use": "Making a site or page findable in search.",
+      "when_not_to_use": "Writing ad copy — use copywriting.",
+      "path": "skills/seo/SKILL.md"
+    },
+    {
+      "name": "email-marketing",
+      "title": "Email Marketing",
+      "description": "Send campaigns, newsletters and cold outreach.",
+      "trigger_keywords": [
+        "newsletter",
+        "email campaign",
+        "cold email",
+        "mailing list",
+        "drip email",
+        "email sequence"
+      ],
+      "when_to_use": "Sending a campaign, newsletter, or outreach sequence.",
+      "when_not_to_use": "Replying to one email — use email-management.",
+      "path": "skills/email-marketing/SKILL.md"
+    },
+    {
+      "name": "ads",
+      "title": "Advertising (Paid Ads)",
+      "description": "Run Facebook/Google/TikTok ads with a budget.",
+      "trigger_keywords": [
+        "ads",
+        "run ads",
+        "Facebook ads",
+        "Google ads",
+        "ad budget",
+        "targeting",
+        "ROAS"
+      ],
+      "when_to_use": "Running or planning a paid ad campaign.",
+      "when_not_to_use": "Organic social posts — use social-media.",
+      "path": "skills/ads/SKILL.md"
+    },
+    {
+      "name": "ecommerce",
+      "title": "E-Commerce",
+      "description": "Sell online: stores, listings, pricing, checkout.",
+      "trigger_keywords": [
+        "online store",
+        "Shopify",
+        "sell online",
+        "product listing",
+        "ecommerce",
+        "open a shop"
+      ],
+      "when_to_use": "Starting a store or listing products for sale.",
+      "when_not_to_use": "Freelancing services — use freelancing.",
+      "path": "skills/ecommerce/SKILL.md"
+    },
+    {
+      "name": "freelancing",
+      "title": "Freelancing & Fiverr",
+      "description": "Find clients, write gigs and proposals, price work.",
+      "trigger_keywords": [
+        "Fiverr",
+        "Upwork",
+        "freelance",
+        "freelancing",
+        "gig",
+        "proposal",
+        "find clients"
+      ],
+      "when_to_use": "Freelancing: gigs, proposals, pricing, clients.",
+      "when_not_to_use": "Selling physical products — use ecommerce.",
+      "path": "skills/freelancing/SKILL.md"
+    },
+    {
+      "name": "scheduling",
+      "title": "Scheduling & Calendar",
+      "description": "Find a time and book meetings across timezones.",
+      "trigger_keywords": [
+        "schedule",
+        "meeting",
+        "calendar",
+        "book a meeting",
+        "find a time",
+        "invite",
+        "timezone meeting"
+      ],
+      "when_to_use": "Scheduling a meeting or finding a time that works.",
+      "when_not_to_use": "Managing tasks — use task-management.",
+      "path": "skills/scheduling/SKILL.md"
+    },
+    {
+      "name": "email-management",
+      "title": "Email Management",
+      "description": "Read, triage, draft and reply to email.",
+      "trigger_keywords": [
+        "email",
+        "inbox",
+        "reply to email",
+        "draft email",
+        "read my email",
+        "triage email"
+      ],
+      "when_to_use": "Reading, triaging, or replying to email.",
+      "when_not_to_use": "A marketing campaign — use email-marketing.",
+      "path": "skills/email-management/SKILL.md"
+    },
+    {
+      "name": "task-management",
+      "title": "Task Management",
+      "description": "Organise work into clear next actions and priorities.",
+      "trigger_keywords": [
+        "to-do",
+        "tasks",
+        "organise work",
+        "priorities",
+        "task list",
+        "kanban"
+      ],
+      "when_to_use": "Organising work, priorities, or a project into tasks.",
+      "when_not_to_use": "Scheduling a meeting — use scheduling.",
+      "path": "skills/task-management/SKILL.md"
+    },
+    {
+      "name": "travel-planning",
+      "title": "Travel Planning",
+      "description": "Plan a trip: destination, itinerary, budget.",
+      "trigger_keywords": [
+        "plan a trip",
+        "itinerary",
+        "travel plan",
+        "holiday plan",
+        "where to go",
+        "trip plan"
+      ],
+      "when_to_use": "Planning a trip or itinerary.",
+      "when_not_to_use": "Booking the flight/hotel — use flight-hotel-booking.",
+      "path": "skills/travel-planning/SKILL.md"
+    },
+    {
+      "name": "flight-hotel-booking",
+      "title": "Flight & Hotel Booking",
+      "description": "Book flights and hotels, compare fares, check status.",
+      "trigger_keywords": [
+        "book a flight",
+        "book a hotel",
+        "cheapest flight",
+        "flight status",
+        "hotel booking",
+        "flight ticket"
+      ],
+      "when_to_use": "Booking a flight or hotel, or checking flight status.",
+      "when_not_to_use": "Planning the whole trip — use travel-planning.",
+      "path": "skills/flight-hotel-booking/SKILL.md"
+    },
+    {
+      "name": "shopping",
+      "title": "Shopping",
+      "description": "Buy a product, compare prices, choose a gift.",
+      "trigger_keywords": [
+        "buy",
+        "shopping",
+        "compare prices",
+        "find a product",
+        "gift idea",
+        "best price",
+        "where to buy"
+      ],
+      "when_to_use": "Buying or choosing a product, or comparing prices.",
+      "when_not_to_use": "Ordering food — use food-ordering.",
+      "path": "skills/shopping/SKILL.md"
+    },
+    {
+      "name": "food-ordering",
+      "title": "Food Ordering",
+      "description": "Order food for delivery or pickup.",
+      "trigger_keywords": [
+        "order food",
+        "food delivery",
+        "takeaway",
+        "order a meal",
+        "restaurant delivery"
+      ],
+      "when_to_use": "Ordering a meal for delivery or pickup.",
+      "when_not_to_use": "Finding a restaurant to visit — use general best practice.",
+      "path": "skills/food-ordering/SKILL.md"
+    },
+    {
+      "name": "fitness",
+      "title": "Fitness & Health",
+      "description": "Plan workouts and track fitness, sleep and health.",
+      "trigger_keywords": [
+        "workout",
+        "fitness",
+        "exercise",
+        "diet",
+        "health",
+        "sleep",
+        "training plan",
+        "gym"
+      ],
+      "when_to_use": "Planning a workout or tracking fitness and health.",
+      "when_not_to_use": "Medical advice — see a clinician, this skill is general guidance only.",
+      "path": "skills/fitness/SKILL.md"
+    },
+    {
+      "name": "goals",
+      "title": "Goals & Habits",
+      "description": "Set goals, build habits, track progress.",
+      "trigger_keywords": [
+        "goal",
+        "habit",
+        "track progress",
+        "milestone",
+        "achieve goal",
+        "new habit"
+      ],
+      "when_to_use": "Setting a goal or habit and tracking progress.",
+      "when_not_to_use": "A daily to-do list — use task-management.",
+      "path": "skills/goals/SKILL.md"
+    },
+    {
+      "name": "meeting-follow-up",
+      "title": "Meeting Follow-Up",
+      "description": "Turn meeting notes into decisions and action items.",
+      "trigger_keywords": [
+        "meeting notes",
+        "follow up",
+        "meeting recap",
+        "action items",
+        "meeting summary"
+      ],
+      "when_to_use": "Turning a meeting into a recap with owners and dates.",
+      "when_not_to_use": "Transcribing the meeting — use transcription.",
+      "path": "skills/meeting-follow-up/SKILL.md"
+    },
+    {
+      "name": "web-research",
+      "title": "Web Research",
+      "description": "Research a topic and gather reliable sources.",
+      "trigger_keywords": [
+        "research",
+        "research a topic",
+        "compare options",
+        "find sources",
+        "deep dive",
+        "investigate"
+      ],
+      "when_to_use": "Researching a topic or comparing options with evidence.",
+      "when_not_to_use": "Checking one claim true/false — use fact-checking.",
+      "path": "skills/web-research/SKILL.md"
+    },
+    {
+      "name": "fact-checking",
+      "title": "Fact-Checking",
+      "description": "Verify a claim against its primary source.",
+      "trigger_keywords": [
+        "is this true",
+        "fact check",
+        "verify",
+        "check this claim",
+        "is it real",
+        "true or false"
+      ],
+      "when_to_use": "Verifying a claim, number, date, or quote.",
+      "when_not_to_use": "General research — use web-research.",
+      "path": "skills/fact-checking/SKILL.md"
+    }
+  ]
+}
