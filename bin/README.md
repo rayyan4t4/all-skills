@@ -1,13 +1,13 @@
 # bin/ — the npx installer
 
-This folder holds the installer that `npx @rayyan4t4/all-skills` runs.
+This folder holds the installer that `npx @rayyanstein/all-skills` runs.
 It is plain Node.js, no dependencies, Node >= 18.
 
 ## Files
 
 - `install.js` — the installer (declared as the `all-skills` bin in
   `package.json`). Run it with `node bin/install.js --help` from a checkout,
-  or `npx @rayyan4t4/all-skills` once the package is published on npm.
+  or `npx @rayyanstein/all-skills` once the package is published on npm.
 
 ## What it installs, per target directory
 
@@ -18,7 +18,7 @@ It is plain Node.js, no dependencies, Node >= 18.
     skills/
       INDEX.md                <- registry, human-readable
       index.json              <- registry, machine-readable
-      <name>/SKILL.md         <- all 50 skills, inside the router folder
+      <name>/SKILL.md         <- all 312 skills, inside the router folder
   <name>/SKILL.md             <- each skill on its own, usable directly
 ```
 
@@ -49,7 +49,7 @@ Antigravity path — do not use it. If Antigravity does not pick the skills up
 from `~/.gemini/config/skills/`, use the per-project fallback instead:
 
 ```bash
-npx @rayyan4t4/all-skills --dir <your-project>/.agents/skills
+npx @rayyanstein/all-skills --dir <your-project>/.agents/skills
 ```
 
 `.agents/skills` (plural) is the workspace path every Antigravity surface

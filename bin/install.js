@@ -2,7 +2,7 @@
 // all-skills installer — no dependencies, Node >= 18.
 // Installs the @all-skills router + every skill into one or more agent
 // skills directories, so any of those agents can route with @all-skills.
-// Usage: npx @rayyan4t4/all-skills [--target claude|codex|muse|antigravity|all|custom]
+// Usage: npx @rayyanstein/all-skills [--target claude|codex|muse|antigravity|all|custom]
 //        [--dir <path>] [--dry-run] [--force] [--list] [--help]
 
 const fs = require("fs");
@@ -44,7 +44,7 @@ function printHelp() {
 all-skills installer — one repo, one mention, the right skill picked automatically.
 
 Usage:
-  npx @rayyan4t4/all-skills [options]
+  npx @rayyanstein/all-skills [options]
 
 Options:
   --target <name>   claude | codex | muse | antigravity | all | custom
@@ -76,7 +76,7 @@ anything, and without --force it skips files that are already identical.
 
 After installing, test it in your agent with:
   ${TEST_PROMPT}
-  (it should route to resume-cv and say so)
+  (it should route to tech-resume and say so)
 `);
 }
 
@@ -252,7 +252,7 @@ function main() {
   for (const target of targets) console.log(`  - ${target.dir}`);
   console.log(`\nThe skills are also available straight from this package at:\n  ${PKG_ROOT}`);
   console.log(`\nTest it in your agent with:\n  ${TEST_PROMPT}`);
-  console.log(`It should route to resume-cv and say so — without you naming the skill.`);
+  console.log(`It should route to tech-resume and say so — without you naming the skill.`);
   if (opts.dryRun) console.log(`\n(dry run: ${totalWould} file(s) would have been copied, nothing changed)`);
 }
 

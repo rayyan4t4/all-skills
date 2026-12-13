@@ -19,8 +19,9 @@ famous, widely-used prebuilt skill. We do not write skills ourselves.
 4. Add an entry to **both** registry files — `skills/INDEX.md` and
    `skills/index.json` — with name, description (from the upstream
    frontmatter), trigger keywords, when to use, when NOT to use, and path.
-5. Add the skill to the routing table in the root `SKILL.md` and to the table
-   in `README.md`.
+5. Add the skill to the routing table in the root `SKILL.md`. The README's
+   category table only needs a touch if the skill starts a new category or
+   changes a count — it lists categories and examples, not every skill.
 
 ## Updating a skill
 
