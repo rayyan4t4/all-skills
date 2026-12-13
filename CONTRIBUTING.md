@@ -1,21 +1,36 @@
 # Contributing to all-skills
 
-## Adding a new skill
-1. Create `skills/<skill-name>/SKILL.md` with frontmatter (`name` + a
-   one-line `description` that says when to use it) and a practical playbook:
-   When to use, Workflow, Output, Pitfalls. No stubs — every skill must be
-   usable standalone.
-2. Add a row to `skills/INDEX.md` (name, one-line use, trigger keywords, path).
-3. Add the skill to the routing table in the root `SKILL.md` and to the table
-   in `README.md`.
-4. If the skill genuinely needs a helper, put it in
-   `skills/<skill-name>/scripts/` and document it in the SKILL.md.
+## What this repo is
 
-## Style
-- Original wording. Do not copy other projects' skill files verbatim.
-- Short, actionable steps over theory. Name the deliverable and how to verify it.
-- Keep each SKILL.md focused: one domain, 30–60 lines is usually enough.
+Every skill here is **vendored verbatim from its upstream author** — a real,
+famous, widely-used prebuilt skill. We do not write skills ourselves.
+
+## Adding a new skill
+
+1. Find a real prebuilt skill in a famous upstream collection. It must be
+   MIT, Apache-2.0, or CC0 licensed — check the skill folder's own license
+   file, not just the repo README. Do not vendor from a repo with no license
+   file, and never from a share-alike (CC-BY-SA) collection.
+2. Copy the skill folder **verbatim** from upstream into
+   `skills/<skill-name>/`, including any `references/` or `scripts/` subfolders
+   the SKILL.md needs. Do not edit the copied content.
+3. Add a row to `SOURCES.md` (skill name, upstream repo URL, upstream path,
+   license, date vendored).
+4. Add an entry to **both** registry files — `skills/INDEX.md` and
+   `skills/index.json` — with name, description (from the upstream
+   frontmatter), trigger keywords, when to use, when NOT to use, and path.
+5. Add the skill to the routing table in the root `SKILL.md` and to the table
+   in `README.md`.
+
+## Updating a skill
+
+Pull the latest version from upstream and replace the folder contents
+verbatim. Update the date in `SOURCES.md`. Do not hand-edit a vendored skill
+to "improve" it — if upstream is wrong, fix it upstream or pick a different
+skill.
 
 ## Pull requests
-- One skill (or one fix) per PR, with a short description of what task it helps with.
-- Test the skill by running a real task with it before submitting.
+
+- One skill (or one fix) per PR, naming the upstream repo and license.
+- Test by installing with `npx @rayyan4t4/all-skills --dry-run` and checking
+  the skill appears in `--list`.

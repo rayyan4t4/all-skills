@@ -40,7 +40,7 @@ deliverable, and the pitfalls. If two loaded skills disagree, follow the
 more specific one and say so.
 
 **Step 5 — Say which skills you used.** One line at the start or end, e.g.
-"Routed via @all-skills → landing-pages + copywriting." The user should
+"Routed via @all-skills → frontend-ui-engineering + boring-marketing-seo-content." The user should
 always be able to see the routing.
 
 **Step 6 — If no skill matches, fall back honestly.** Say "No specialist
@@ -65,62 +65,63 @@ verify the result, and suggest a skill that could be added for next time.
 
 | User intent / keywords | Load this skill |
 |---|---|
-| design UI, layout, wireframe, mockup, colour, typography, user flow | `ui-design` |
-| build / code a website, React, HTML/CSS, component, responsive | `frontend-dev` |
-| landing page, sales page, hero, conversion, signup page | `landing-pages` |
-| edit video, cut, transitions, captions, reels, shorts, timeline | `video-editing` |
-| write a video script, narration, storyboard, hook, voiceover script | `video-scripting` |
-| dub, subtitle, translate video, SRT, captions, lip-sync | `dubbing-subtitles` |
-| YouTube channel, upload, title, thumbnail plan, grow channel | `youtube-creator` |
-| podcast, audio show, episode, record, publish audio | `podcast-production` |
-| edit photo, retouch, remove background, colour correct, resize | `photo-editing` |
-| logo, poster, banner, brand kit, graphic, flyer, social graphic | `graphic-design` |
-| YouTube thumbnail, click-through, thumbnail text | `thumbnails` |
-| product photo, clean up a product shot, listing photo | `product-shots` |
-| generate an image, AI art, illustration, prompt an image model | `image-generation` |
-| Python script, automate, parse file, data script | `python-dev` |
-| full website / web app, backend, database, full-stack | `web-dev` |
-| connect an API, OAuth, webhook, third-party service, SDK | `api-integration` |
-| bug, error, crash, not working, fix code, stack trace | `debugging` |
-| review code, quality, security, refactor, best practice | `code-review` |
-| write tests, unit test, test coverage, QA, verify behaviour | `testing` |
-| git, commit, branch, merge conflict, pull request, GitHub | `git-github` |
-| deploy, hosting, domain, Vercel, CI/CD, go live, server | `deployment` |
-| analyse data, spreadsheet data, chart, statistics, CSV, insight | `data-analysis` |
-| machine learning, train a model, classification, prediction | `ml-basics` |
-| chatbot, RAG, LLM app, AI agent, embeddings, vector search | `llm-apps` |
-| write a better prompt, prompt engineering, system prompt | `prompt-engineering` |
-| transcribe audio/video, speech to text, meeting transcript | `transcription` |
-| Word/PDF document, report, letter, contract, write a doc | `documents` |
-| Excel/Sheets, formula, budget sheet, table, pivot | `spreadsheets` |
-| slides, deck, pitch, presentation, PowerPoint | `presentations` |
-| CV, resume, cover letter, job application, LinkedIn profile | `resume-cv` |
-| ad copy, sales copy, tagline, product description, write to sell | `copywriting` |
-| translate text, language, Urdu/English, localise | `translation` |
-| Instagram/TikTok/X post, content calendar, grow social, viral | `social-media` |
-| rank on Google, keywords, backlinks, SEO, meta tags, sitemap | `seo` |
-| email campaign, newsletter, drip, cold email, mailing list | `email-marketing` |
-| run ads, Facebook/Google ads, ad budget, targeting, ROAS | `ads` |
-| online store, Shopify, sell online, product listing, checkout | `ecommerce` |
-| Fiverr, Upwork, freelance gig, find clients, price a service | `freelancing` |
-| schedule, meeting, calendar, find a time, invite, timezone | `scheduling` |
-| inbox, read/reply email, triage mail, draft an email | `email-management` |
-| to-do, tasks, organise work, priorities, kanban | `task-management` |
-| plan a trip, itinerary, where to go, holiday plan | `travel-planning` |
-| book a flight / hotel, cheapest fare, check-in, flight status | `flight-hotel-booking` |
-| buy a product, compare prices, find a deal, gift idea | `shopping` |
-| order food, delivery, restaurant, takeaway | `food-ordering` |
-| workout, fitness, diet, health, sleep, steps, training plan | `fitness` |
-| set a goal, habit, track progress, milestone, accountability | `goals` |
-| meeting notes, follow up, action items, recap a meeting | `meeting-follow-up` |
-| research a topic, compare options, find sources, deep dive | `web-research` |
-| is this true, verify a claim, check a fact, source check | `fact-checking` |
+| accessibility, WCAG, a11y, screen reader, contrast, keyboard navigation, audit page accessibility | `accessibility-engineering` |
+| API design, REST, GraphQL, interface design, endpoint design, type contracts, module boundaries | `api-and-interface-design` |
+| SEO sprint, 30-day SEO, rank a page, search intent, commercial page SEO | `blitz-seo` |
+| keyword research, keywords, search queries, topic families, content briefs, search intent | `boring-marketing-keyword-research` |
+| SEO content, search content, write for search, intent, citations, refresh content | `boring-marketing-seo-content` |
+| site audit, SEO audit, robots.txt, sitemap, broken links, page speed, crawl site, technical SEO | `boring-marketing-site-audit` |
+| marketing plan, marketing context, start marketing, route marketing work, business evidence | `boring-marketing-start-here` |
+| brainstorm, new feature, new idea, creative work, plan something new, think before coding | `brainstorming` |
+| CI/CD, pipeline, GitHub Actions, build pipeline, deploy pipeline, quality gates, automation | `ci-cd-and-automation` |
+| Claude API, Anthropic SDK, model ids, pricing, streaming, tool use, MCP, caching, token counting | `claude-api` |
+| code review, review code, review PR, review diff, code quality, review before merge | `code-review-and-quality` |
+| deep research, research report, autonomous research, search and synthesise, research a topic | `deep-research` |
+| design, logo, brand identity, design tokens, banner, slides, icon, social photo, corporate identity | `design` |
+| Word document, docx, create Word doc, edit Word doc, Word template, dotx | `docx` |
+| doubt, challenge decision, adversarial review, stress-test plan, second opinion on decision | `doubt-driven-development` |
+| frontend design, UI design, visual design, aesthetic, typography, distinctive UI, not templated | `frontend-design` |
+| build UI, frontend, component, layout, responsive, accessible UI, production UI | `frontend-ui-engineering` |
+| git, commit, branch, merge conflict, pull request, changelog, release, version, tag | `git-workflow-and-versioning` |
+| grill, stress-test thinking, sharpen plan, interview me, challenge my idea | `grilling` |
+| video, edit video, make video, HTML to video, render MP4, launch film, explainer, vertical clip, captions | `hyperframes` |
+| video blocks, transitions, kinetic type, captions, charts, video components, ready-made visuals | `hyperframes-registry` |
+| design audit, critique UI, polish UI, redesign, bolder, quieter, design system, DESIGN.md | `impeccable` |
+| implement incrementally, thin slices, small verifiable steps, feature flag rollout | `incremental-implementation` |
+| interview me, clarify, what do I actually want, underspecified, grill me, are we sure | `interview-me` |
+| literature review, systematic review, PubMed, arXiv, research synthesis, screening papers | `literature-review` |
+| LLM eval, evaluate model, eval harness, benchmark LLM, RAG eval, agent eval | `llm-evaluation` |
+| pitch deck, pitch, VC pitch, audit deck, startup pitch, investor deck | `master-pitcher` |
+| MCP server, Model Context Protocol, build MCP, MCP tools, wrap API for Claude | `mcp-builder` |
+| video media, music, sound effects, images, voiceover, avatar, footage, colour grade, video assets | `media-use` |
+| ML workflow, machine learning experiment, ML pipeline, train model, ML project workflow | `mle-workflow` |
+| find paper, search papers, PubMed, arXiv, citations, open access, scholarly search | `paper-lookup` |
+| PDF, read PDF, edit PDF, merge PDF, split PDF, OCR, fill PDF form, extract tables PDF | `pdf` |
+| performance, slow code, optimise, Core Web Vitals, load time, N+1 query, profiling | `performance-optimization` |
+| plan tasks, break down work, task breakdown, estimate scope, order tasks | `planning-and-task-breakdown` |
+| slides, PowerPoint, pptx, pitch deck, presentation, slide deck, create slides | `pptx` |
+| RAG, chatbot, retrieval, embeddings, vector search, chatbot over documents | `rag-implementation` |
+| scikit-learn, classification, regression, clustering, ML pipeline, model evaluation, sklearn | `scikit-learn` |
+| security, harden, vulnerability, OWASP, auth, input validation, audit dependencies, XSS, SQL injection | `security-and-hardening` |
+| create skill, make skill, improve skill, skill eval, write a skill, optimise skill | `skill-creator` |
+| official docs, source-cited code, verify against docs, framework docs, authoritative code | `source-driven-development` |
+| spec, specification, PRD, requirements, spec before code, write spec | `spec-driven-development` |
+| subagents, parallel agents, execute plan, delegate to subagents, multi-agent | `subagent-driven-development` |
+| debug, bug, test failure, crash, diagnose bug, fix bug, unexpected behaviour | `systematic-debugging` |
+| TDD, test first, red-green-refactor, write tests first, failing test | `test-driven-development` |
+| verify, done, complete, passing, check before claiming done, evidence, confirm it works | `verification-before-completion` |
+| web artifact, HTML artifact, React artifact, Tailwind, shadcn, interactive artifact | `web-artifacts-builder` |
+| test web app, Playwright, browser test, screenshot, UI test, verify site, browser logs | `webapp-testing` |
+| write plan, implementation plan, plan before code, multi-step plan | `writing-plans` |
+| write skill, create skill, skill format, verify skill, skill testing | `writing-skills` |
+| spreadsheet, Excel, xlsx, CSV, formulas, edit spreadsheet, read spreadsheet | `xlsx` |
 
 ## Example routings
 
 - "@all-skills make a landing page for my bakery" → read the registry,
-  match "landing page" → `landing-pages` (+ `copywriting` for the hero text).
-- "@all-skills edit my vlog and add Urdu subtitles" → `video-editing` + `dubbing-subtitles`.
-- "@all-skills help me apply for jobs" → `resume-cv` (+ `email-management` for applications).
-- "@all-skills plan a trip to Istanbul and book flights" → `travel-planning` + `flight-hotel-booking`.
-- "@all-skills build a chatbot over my PDFs" → `llm-apps` (+ `api-integration` if it needs deploying).
+  match "landing page" → `frontend-ui-engineering` (+ `boring-marketing-seo-content` for the copy).
+- "@all-skills edit my vlog and add captions" → `hyperframes` + `media-use`.
+- "@all-skills help me apply for jobs" → `interview-me` (+ `master-pitcher` for the pitch).
+- "@all-skills audit my site's SEO" → `boring-marketing-site-audit` (+ `blitz-seo` for the sprint).
+- "@all-skills build a chatbot over my PDFs" → `rag-implementation` (+ `mcp-builder` if it needs an MCP server).
+- "@all-skills review my code before I merge" → `code-review-and-quality` (+ `security-and-hardening` for the security pass).
