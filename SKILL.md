@@ -20,7 +20,7 @@ router file (repo checkout, or the `all-skills/` folder the npx installer
 creates). If that path does not exist — some tools flatten an install — look
 for `INDEX.md` / `index.json` next to this file instead and read whichever
 exists. Do NOT list, open, or scan every folder under `skills/`. Do NOT read all
-50 SKILL.md files. The registry is the only file you read at routing time.
+159 SKILL.md files. The registry is the only file you read at routing time.
 
 **Step 2 — Match the prompt against trigger keywords.**
 Extract the verb (make, fix, write, plan, book, analyse, edit, post,
