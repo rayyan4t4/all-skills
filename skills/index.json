@@ -52,6 +52,16 @@
       "path": "skills/agent-development/SKILL.md"
     },
     {
+      "name": "agentfolio",
+      "title": "AgentFolio",
+      "category": "Data & AI",
+      "description": "Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFolio directory.",
+      "triggers": "agentfolio, Skill for discovering and researching autonomous AI agents,",
+      "when_to_use": "Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFolio directory.",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/agentfolio/SKILL.md"
+    },
+    {
       "name": "ahrefs-research",
       "title": "Ahrefs Research",
       "category": "Research",
@@ -90,6 +100,26 @@
       "when_to_use": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or…",
       "when_not_to_use": "Not for implementing an API; use only when designing its interface.",
       "path": "skills/api-and-interface-design/SKILL.md"
+    },
+    {
+      "name": "apply-figure-drawing-fundamentals",
+      "title": "Apply Figure Drawing Fundamentals",
+      "category": "UI & frontend",
+      "description": "Use when drawing the human figure with accurate proportion, structure, and anatomical believability",
+      "triggers": "apply figure drawing fundamentals, Use when drawing the human figure with accurate",
+      "when_to_use": "Use when drawing the human figure with accurate proportion, structure, and anatomical believability",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/apply-figure-drawing-fundamentals/SKILL.md"
+    },
+    {
+      "name": "apply-impromptu-speaking-practice",
+      "title": "Apply Impromptu Speaking Practice",
+      "category": "Communication & documents",
+      "description": "Use when someone freezes when put on the spot — asked a surprise question in a meeting, called on to \"say a few words\", or expected to respond quickly in conversation — and wants a daily drill to shor…",
+      "triggers": "apply impromptu speaking practice, Use when someone freezes when put on the",
+      "when_to_use": "Use when someone freezes when put on the spot — asked a surprise question in a meeting, called on to \"say a few words\", or expected to respond quickly in conversation — and wants a daily drill to shor…",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/apply-impromptu-speaking-practice/SKILL.md"
     },
     {
       "name": "arabic-writing",
@@ -412,6 +442,16 @@
       "path": "skills/break-even-calc/SKILL.md"
     },
     {
+      "name": "browser-automation",
+      "title": "Browser Automation",
+      "category": "Security & review",
+      "description": "Build reliable browser checks using observed UI state, semantic locators, bounded waits, isolated test data and explicit outcome verification.",
+      "triggers": "browser automation, Build reliable browser checks using observed UI state,",
+      "when_to_use": "Build reliable browser checks using observed UI state, semantic locators, bounded waits, isolated test data and explicit outcome verification.",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/browser-automation/SKILL.md"
+    },
+    {
       "name": "budget-cash-flow",
       "title": "Budget & Cash Flow",
       "category": "Business & finance",
@@ -560,6 +600,16 @@
       "when_to_use": "AI-native tutor and onboarding workflow for the four independent Claude certification tracks in AI Engineering from Scratch. Use when a learner wants to choose a Claude certification, prepare for CCAO…",
       "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
       "path": "skills/claude-certification/SKILL.md"
+    },
+    {
+      "name": "claude-code-guide",
+      "title": "Claude Code Guide",
+      "category": "Coding & dev",
+      "description": "To provide a comprehensive reference for configuring and using Claude Code (the agentic coding tool) to its full potential. This skill synthesizes best practices, configuration templates, and advanced…",
+      "triggers": "claude code guide, To provide a comprehensive reference for configuring and",
+      "when_to_use": "To provide a comprehensive reference for configuring and using Claude Code (the agentic coding tool) to its full potential. This skill synthesizes best practices, configuration templates, and advanced…",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/claude-code-guide/SKILL.md"
     },
     {
       "name": "client-profitability",
@@ -1072,6 +1122,16 @@
       "path": "skills/exam-prep-guide-builder/SKILL.md"
     },
     {
+      "name": "examprep-ai",
+      "title": "ExamPrep AI",
+      "category": "Education & learning",
+      "description": "Exam preparation assistant that converts syllabi, past papers, or notes into a ranked High Score Roadmap. Covers theory, numericals, MCQs, coding, and lab prep, ordered Easy → Medium → Hard. Use for l…",
+      "triggers": "examprep ai, Exam preparation assistant that converts syllabi, past papers,",
+      "when_to_use": "Exam preparation assistant that converts syllabi, past papers, or notes into a ranked High Score Roadmap. Covers theory, numericals, MCQs, coding, and lab prep, ordered Easy → Medium → Hard. Use for l…",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/examprep-ai/SKILL.md"
+    },
+    {
       "name": "executing-plans",
       "title": "Executing Plans",
       "category": "Coding & dev",
@@ -1250,6 +1310,16 @@
       "when_to_use": "Help founders close their first customers and build repeatable sales processes. Use when someone is doing founder-led sales, trying to get their first customers, writing cold outreach, running early s…",
       "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
       "path": "skills/founder-sales/SKILL.md"
+    },
+    {
+      "name": "free-api-keys",
+      "title": "Free API Keys",
+      "category": "Data & AI",
+      "description": "Use when an agent or operator needs LLM API keys without a credit card, or when provisioning a stack on $0/month. Pairs with local-llm-ollama, free-apis.md.",
+      "triggers": "free api keys, Use when an agent or operator needs LLM",
+      "when_to_use": "Use when an agent or operator needs LLM API keys without a credit card, or when provisioning a stack on $0/month. Pairs with local-llm-ollama, free-apis.md.",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/free-api-keys/SKILL.md"
     },
     {
       "name": "frontend-design",
@@ -1742,6 +1812,26 @@
       "path": "skills/loan-application-prep/SKILL.md"
     },
     {
+      "name": "local-llm-ollama",
+      "title": "Local LLM with Ollama",
+      "category": "Data & AI",
+      "description": "Run single-machine Ollama with sane models, context, and health checks. Use when starting local inference, working offline, or backing embeddings and drafts locally.",
+      "triggers": "local llm ollama, Run single-machine Ollama with sane models, context, and",
+      "when_to_use": "Run single-machine Ollama with sane models, context, and health checks. Use when starting local inference, working offline, or backing embeddings and drafts locally.",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/local-llm-ollama/SKILL.md"
+    },
+    {
+      "name": "local-voice-mcp",
+      "title": "Local Voice MCP",
+      "category": "Video & media",
+      "description": "Speak aloud, synthesize local text-to-speech audio, and manage Quiet Mode or playback settings using the local-voice-mcp MCP server and tray controller. Use when the user asks you to speak, read somet…",
+      "triggers": "local voice mcp, Speak aloud, synthesize local text-to-speech audio, and manage",
+      "when_to_use": "Speak aloud, synthesize local text-to-speech audio, and manage Quiet Mode or playback settings using the local-voice-mcp MCP server and tray controller. Use when the user asks you to speak, read somet…",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/local-voice-mcp/SKILL.md"
+    },
+    {
       "name": "localization-l10n",
       "title": "Localization",
       "category": "Communication & documents",
@@ -1932,6 +2022,16 @@
       "path": "skills/net-worth/SKILL.md"
     },
     {
+      "name": "not-a-vibe-coder",
+      "title": "Not a Vibe Coder",
+      "category": "Coding & dev",
+      "description": "Turns vague prompts into 8 structured planning files for brand new projects. DO NOT use on existing codebases.",
+      "triggers": "not a vibe coder, Turns vague prompts into 8 structured planning files",
+      "when_to_use": "Turns vague prompts into 8 structured planning files for brand new projects. DO NOT use on existing codebases.",
+      "when_not_to_use": "Do not use on existing codebases — for brand-new projects only.",
+      "path": "skills/not-a-vibe-coder/SKILL.md"
+    },
+    {
       "name": "observability-and-instrumentation",
       "title": "Observability And Instrumentation",
       "category": "Data & AI",
@@ -1960,6 +2060,16 @@
       "when_to_use": "Compare multiple job offers side-by-side with total compensation analysis",
       "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
       "path": "skills/offer-comparison-analyzer/SKILL.md"
+    },
+    {
+      "name": "ollama-stack",
+      "title": "Ollama Stack",
+      "category": "Data & AI",
+      "description": "Run local LLM workloads with Ollama, Open WebUI, and GPU-aware tuning",
+      "triggers": "ollama stack, Run local LLM workloads with Ollama, Open WebUI,",
+      "when_to_use": "Run local LLM workloads with Ollama, Open WebUI, and GPU-aware tuning",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/ollama-stack/SKILL.md"
     },
     {
       "name": "osint-investigation",
@@ -2680,6 +2790,16 @@
       "when_to_use": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and…",
       "when_not_to_use": "Not for implementing; specifying first.",
       "path": "skills/spec-driven-development/SKILL.md"
+    },
+    {
+      "name": "spline-3d-integration",
+      "title": "Spline 3D Integration",
+      "category": "UI & frontend",
+      "description": "Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime control API.",
+      "triggers": "spline 3d integration, Use when adding interactive 3D scenes from Spline.design",
+      "when_to_use": "Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime control API.",
+      "when_not_to_use": "Not for unrelated tasks; use only when the description above matches.",
+      "path": "skills/spline-3d-integration/SKILL.md"
     },
     {
       "name": "springboot-patterns",
