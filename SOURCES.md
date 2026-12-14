@@ -335,6 +335,22 @@ replace the folder contents. Keep the upstream license notice intact.
 | `youtube-notetaker` | https://github.com/dair-ai/dair-academy-plugins | `plugins/youtube-notetaker/skills/youtube-notetaker/` | MIT |
 | `zero-based-budget` | https://github.com/openaccountant/skills | `personal/zero-based-budget/SKILL.md` | MIT |
 
+## License notes
+
+- MIT and Apache-2.0 skills are redistributed with attribution, as their licences allow. Per-skill `LICENSE.txt` / `LICENSE` files are copied verbatim into the skill folders where upstream ships them (all 10 Anthropic skills, `impeccable`, and the six sickn33 skills with their own LICENSE file; `deep-research` carries `UPSTREAM-LICENSE.txt` + `UPSTREAM-NOTICE.md`).
+- Excluded on licence grounds: Vercel agent skills (no LICENSE file upstream), anthropics `doc-coauthoring` (no LICENSE.txt), ComposioHQ/awesome-claude-skills (README claims Apache-2.0 but no LICENSE file), trailofbits/skills (CC-BY-SA-4.0 share-alike — incompatible with this MIT repo).
+- Known upstream gaps (not fetch failures): `claude-api` references `shared/evals/report/build-report.mjs` and `agents/README.md`, which do not exist upstream; `design` references `assets/design-tokens.json`, which does not exist upstream; `boring-marketing-keyword-research` references two files in skills outside this repo (`boring-marketing-ai-search`, `boring-marketing-local-seo-plan`); `writing-skills` links a file in the separate `using-superpowers` skill, not vendored here.
+
+## Expansion — 109 more skills (2026-12-13)
+
+Staged verbatim from upstream into `~/workspace/all-skills-vendor/vendored2/` and merged here. Excluded on licence grounds: `claude-security`, `threat-model`, `attack-surface-analysis` (Anthropic claude-security plugin licence: internal use only, no distribution). Held back, not published: 54 `.ttf` font files in `canvas-design/canvas-fonts/` (binary — needs browser upload, per the binary-push lesson) and 30 extra files in `design-system/` beyond the ECC `SKILL.md` (provenance unverified — another upstream's files merged into the same folder during concurrent staging).
+
+Note: `design-taste-frontend` (Leonxlnx/taste-skill) was staged from that repo, but the inventory run's shallow clone of it was interrupted (see `~/workspace/all-skills-vendor/inventory-group-e.md`), so its upstream provenance is unverified — re-check against the repo before relying on it. The `design-system` SKILL.md is the ECC one; its 30 held supporting files match the ui-ux-pro-max `design-system` slice, not ECC, so they stay out until reconciled.
+
+## Gap-filling round — 153 more skills (2026-12-13)
+
+Career & jobs (11), education & learning (17), business & finance (58), productivity & life (37), communication & documents (30) — all vendored verbatim from their upstream authors, fetched via raw.githubusercontent.com (productivity and communication batches pinned to the upstream commit SHAs in their staging reports; every communication SKILL.md verified against its recorded SHA-256). Nothing here was written by us.
+
 ## License notes — gap-filling round
 
 - Excluded on licence grounds: GarethManning/education-agent-skills (CC BY-SA 4.0), David-Saeteros academic-writing (CC BY 4.0), gislio/claude-language-tutor (GPL-3.0), erp-mafia/accounted (AGPL-3.0), AGI `financial-analyst` (MIT + Commons Clause), sickn33 `recruit` (LicenseRef-Treg), ComposioHQ/awesome-claude-skills (no LICENSE file), trailofbits/skills (CC-BY-SA-4.0), plus several no-LICENSE repos (see SELECTION-2.md).
